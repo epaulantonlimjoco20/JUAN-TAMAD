@@ -1,0 +1,65 @@
+{
+  "id": "river",
+  "length": 164,
+  "bossGate": 145,
+  "bossX": 14.2,
+  "bossHealth": 44,
+  "checkpoint": 69,
+  "spawns": [
+    {
+      "actor": "r_shokoy",
+      "x": 16,
+      "y": -0.18,
+      "at": 9
+    },
+    {
+      "actor": "r_flying_aswang",
+      "x": 2.2,
+      "y": 3.65,
+      "at": 22
+    },
+    {
+      "actor": "r_sirena",
+      "x": 16.6,
+      "y": -0.15,
+      "at": 36
+    },
+    {
+      "actor": "r_shokoy",
+      "x": 2,
+      "y": -0.16,
+      "at": 51
+    },
+    {
+      "actor": "r_flying_aswang",
+      "x": 16,
+      "y": 3.8,
+      "at": 65
+    },
+    {
+      "actor": "r_sirena",
+      "x": 2.3,
+      "y": -0.1,
+      "at": 79
+    },
+    {
+      "actor": "r_shokoy",
+      "x": 17,
+      "y": -0.25,
+      "at": 94
+    },
+    {
+      "actor": "r_flying_aswang",
+      "x": 1.5,
+      "y": 3.8,
+      "at": 112
+    },
+    {
+      "actor": "r_sirena",
+      "x": 17.1,
+      "y": -0.13,
+      "at": 127
+    }
+  ],
+  "hazards": []
+}

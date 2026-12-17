@@ -1,0 +1,6 @@
+{
+  "name": "AntingAnting.Editor",
+  "rootNamespace": "AntingAnting.Editor",
+  "references": ["AntingAnting.Runtime", "Unity.InputSystem", "UnityEditor.TestRunner", "UnityEngine.TestRunner"],
+  "includePlatforms": ["Editor"]
+}

@@ -1,0 +1,7 @@
+<linker>
+  <assembly fullname="AntingAnting.Runtime">
+    <type fullname="AntingAnting.Campaign" preserve="all" />
+    <type fullname="AntingAnting.Preferences" preserve="all" />
+    <type fullname="AntingAnting.KeySite" preserve="all" />
+  </assembly>
+</linker>

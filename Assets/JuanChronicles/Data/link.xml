@@ -1,0 +1,8 @@
+<linker>
+  <assembly fullname="AntingAnting.Runtime">
+    <!-- Newtonsoft constructs these persisted models and accesses their fields through reflection. -->
+    <type fullname="AntingAnting.Campaign" preserve="all" />
+    <type fullname="AntingAnting.KeySite" preserve="all" />
+    <type fullname="AntingAnting.Preferences" preserve="all" />
+  </assembly>
+</linker>

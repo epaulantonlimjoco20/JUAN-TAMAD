@@ -1,0 +1,6 @@
+{
+  "name": "AntingAnting.Runtime",
+  "rootNamespace": "AntingAnting",
+  "references": [ "Unity.InputSystem", "UnityEngine.UI" ],
+  "autoReferenced": true
+}

@@ -1,0 +1,66 @@
+{
+  "id": "bayan",
+  "length": 164,
+  "bossGate": 146,
+  "bossX": 152.6,
+  "bossY": 0,
+  "bossHealth": 30,
+  "checkpoint": 74,
+  "spawns": [
+    {
+      "actor": "v_tiktik",
+      "x": 22,
+      "y": 2.9,
+      "at": 14
+    },
+    {
+      "actor": "v_tiyanak",
+      "x": 32,
+      "y": 0,
+      "at": 24
+    },
+    {
+      "actor": "v_manananggal",
+      "x": 46,
+      "y": 3.2,
+      "at": 38
+    },
+    {
+      "actor": "v_tiyanak",
+      "x": 62,
+      "y": 0,
+      "at": 54
+    },
+    {
+      "actor": "v_tiktik",
+      "x": 78,
+      "y": 2.8,
+      "at": 70
+    },
+    {
+      "actor": "v_manananggal",
+      "x": 90,
+      "y": 3.1,
+      "at": 82
+    },
+    {
+      "actor": "v_tiyanak",
+      "x": 106,
+      "y": 0,
+      "at": 98
+    },
+    {
+      "actor": "v_tiktik",
+      "x": 119,
+      "y": 2.8,
+      "at": 111
+    },
+    {
+      "actor": "v_manananggal",
+      "x": 139,
+      "y": 3,
+      "at": 131
+    }
+  ],
+  "hazards": []
+}

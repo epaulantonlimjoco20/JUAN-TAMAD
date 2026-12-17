@@ -1,0 +1,72 @@
+{
+  "id": "mountain",
+  "length": 164,
+  "bossGate": 146,
+  "bossX": 157,
+  "bossY": 0,
+  "bossHealth": 100,
+  "checkpoint": 74,
+  "spawns": [
+    {
+      "actor": "f_duwende",
+      "x": 19,
+      "y": 0,
+      "at": 11
+    },
+    {
+      "actor": "v_tiktik",
+      "x": 28,
+      "y": 3,
+      "at": 20
+    },
+    {
+      "actor": "f_aswang",
+      "x": 42,
+      "y": 0,
+      "at": 34
+    },
+    {
+      "actor": "v_manananggal",
+      "x": 52,
+      "y": 3,
+      "at": 44
+    },
+    {
+      "actor": "v_tiyanak",
+      "x": 68,
+      "y": 0,
+      "at": 60
+    },
+    {
+      "actor": "f_flying_aswang",
+      "x": 80,
+      "y": 3.3,
+      "at": 72
+    },
+    {
+      "actor": "f_duwende",
+      "x": 95,
+      "y": 0,
+      "at": 87
+    },
+    {
+      "actor": "f_aswang",
+      "x": 116,
+      "y": 0,
+      "at": 108
+    },
+    {
+      "actor": "f_forest_tiktik",
+      "x": 125,
+      "y": 3.2,
+      "at": 117
+    },
+    {
+      "actor": "v_tiyanak",
+      "x": 139,
+      "y": 0,
+      "at": 131
+    }
+  ],
+  "hazards": []
+}

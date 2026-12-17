@@ -1,0 +1,93 @@
+{
+  "id": "forest",
+  "length": 154.0698,
+  "bossGate": 137,
+  "bossX": 149.7093,
+  "bossY": 0,
+  "bossHealth": 40,
+  "checkpoint": 70,
+  "spawns": [
+    {
+      "actor": "f_aswang",
+      "x": 26.344,
+      "y": 0.0,
+      "at": 18.344
+    },
+    {
+      "actor": "f_aswang",
+      "x": 47,
+      "y": 0,
+      "at": 39
+    },
+    {
+      "actor": "f_flying_aswang",
+      "x": 50.781,
+      "y": 3.24,
+      "at": 42.781
+    },
+    {
+      "actor": "f_duwende",
+      "x": 68,
+      "y": 0,
+      "at": 60
+    },
+    {
+      "actor": "f_forest_tiktik",
+      "x": 76.732,
+      "y": 4.36,
+      "at": 68.732
+    },
+    {
+      "actor": "f_forest_tiktik",
+      "x": 78.852,
+      "y": 3.906,
+      "at": 70.852,
+      "scale": 0.85
+    },
+    {
+      "actor": "f_forest_tiktik",
+      "x": 81.032,
+      "y": 4.451,
+      "at": 73.032,
+      "scale": 0.85
+    },
+    {
+      "actor": "f_flying_aswang",
+      "x": 94,
+      "y": 3.6,
+      "at": 86
+    },
+    {
+      "actor": "f_duwende",
+      "x": 102.32,
+      "y": 0.0,
+      "at": 94.32
+    },
+    {
+      "actor": "f_aswang",
+      "x": 118,
+      "y": 0,
+      "at": 110
+    },
+    {
+      "actor": "f_forest_tiktik",
+      "x": 131,
+      "y": 3.4,
+      "at": 123
+    }
+  ],
+  "hazards": [
+    {
+      "kind": "mound",
+      "x": 45,
+      "width": 0.7,
+      "top": 0.52
+    },
+    {
+      "kind": "mound",
+      "x": 96,
+      "width": 0.7,
+      "top": 0.52
+    }
+  ]
+}

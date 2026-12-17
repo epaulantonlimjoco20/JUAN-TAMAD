@@ -1,0 +1,7607 @@
+fileFormatVersion: 2
+guid: a54066a22bdd7db49bbb2e032b853918
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3546934715504336690
+    second: JTJuanArt2_0
+  - first:
+      213: 6449635390387504682
+    second: JTJuanArt2_1
+  - first:
+      213: -4856228463178678146
+    second: JTJuanArt2_2
+  - first:
+      213: 8399040074286489750
+    second: JTJuanArt2_3
+  - first:
+      213: -6809947421009326634
+    second: JTJuanArt2_4
+  - first:
+      213: -7496650356546307074
+    second: JTJuanArt2_5
+  - first:
+      213: -1936280095819406076
+    second: JTJuanArt2_6
+  - first:
+      213: 3171251965966068290
+    second: JTJuanArt2_7
+  - first:
+      213: -7254833045583776095
+    second: JTJuanArt2_8
+  - first:
+      213: 3020199598858446273
+    second: JTJuanArt2_9
+  - first:
+      213: 2705043783968319753
+    second: JTJuanArt2_10
+  - first:
+      213: 9004221815068328727
+    second: JTJuanArt2_11
+  - first:
+      213: 4863352774986647245
+    second: JTJuanArt2_12
+  - first:
+      213: -2103266358323412732
+    second: JTJuanArt2_13
+  - first:
+      213: 602826415707928826
+    second: JTJuanArt2_14
+  - first:
+      213: 2881072844655621059
+    second: JTJuanArt2_15
+  - first:
+      213: -4289473581773407388
+    second: JTJuanArt2_16
+  - first:
+      213: 4555665257418749513
+    second: JTJuanArt2_17
+  - first:
+      213: 1865498662735160139
+    second: JTJuanArt2_18
+  - first:
+      213: -1454358456718347595
+    second: JTJuanArt2_19
+  - first:
+      213: -5059070305781818615
+    second: JTJuanArt2_20
+  - first:
+      213: -2493926279069680969
+    second: JTJuanArt2_21
+  - first:
+      213: 8398846026348773638
+    second: JTJuanArt2_22
+  - first:
+      213: -8951647544798074195
+    second: JTJuanArt2_23
+  - first:
+      213: 2987923261084890814
+    second: JTJuanArt2_24
+  - first:
+      213: -4781185145172471189
+    second: JTJuanArt2_25
+  - first:
+      213: 7056621000247421169
+    second: JTJuanArt2_26
+  - first:
+      213: -5270501748830243522
+    second: JTJuanArt2_27
+  - first:
+      213: 2936929686520898722
+    second: JTJuanArt2_28
+  - first:
+      213: -221518282366018708
+    second: JTJuanArt2_29
+  - first:
+      213: 8029713813193529756
+    second: JTJuanArt2_30
+  - first:
+      213: -3896982065022450229
+    second: JTJuanArt2_31
+  - first:
+      213: -57964041112090605
+    second: JTJuanArt2_32
+  - first:
+      213: -6486164059140538730
+    second: JTJuanArt2_33
+  - first:
+      213: 7917844664973150366
+    second: JTJuanArt2_34
+  - first:
+      213: -8720641587992466641
+    second: JTJuanArt2_35
+  - first:
+      213: 682623487338073052
+    second: JTJuanArt2_36
+  - first:
+      213: 2440948242830520630
+    second: JTJuanArt2_37
+  - first:
+      213: 5569161050089881333
+    second: JTJuanArt2_38
+  - first:
+      213: -6113567572073711892
+    second: JTJuanArt2_39
+  - first:
+      213: -6209465944201820458
+    second: JTJuanArt2_40
+  - first:
+      213: 3094776203114373723
+    second: JTJuanArt2_41
+  - first:
+      213: -867150423749066710
+    second: JTJuanArt2_42
+  - first:
+      213: -7888012470935971616
+    second: JTJuanArt2_43
+  - first:
+      213: 8167634614046028887
+    second: JTJuanArt2_44
+  - first:
+      213: -8214813302381158100
+    second: JTJuanArt2_45
+  - first:
+      213: -5018707982196512381
+    second: JTJuanArt2_46
+  - first:
+      213: 4008900314539936741
+    second: JTJuanArt2_47
+  - first:
+      213: 6838944889272835392
+    second: JTJuanArt2_48
+  - first:
+      213: 8979274952252099289
+    second: JTJuanArt2_49
+  - first:
+      213: 1843884978412388795
+    second: JTJuanArt2_50
+  - first:
+      213: 5544895599834398435
+    second: JTJuanArt2_51
+  - first:
+      213: 809489116472135422
+    second: JTJuanArt2_52
+  - first:
+      213: 4067353526753426020
+    second: JTJuanArt2_53
+  - first:
+      213: 4133384004376251906
+    second: JTJuanArt2_54
+  - first:
+      213: -3008862154143144852
+    second: JTJuanArt2_55
+  - first:
+      213: 6803847768400220932
+    second: JTJuanArt2_56
+  - first:
+      213: 2673649587086595769
+    second: JTJuanArt2_57
+  - first:
+      213: 3989397138741644261
+    second: JTJuanArt2_58
+  - first:
+      213: -2102627513778392418
+    second: JTJuanArt2_59
+  - first:
+      213: 8049765802062169212
+    second: JTJuanArt2_60
+  - first:
+      213: -7605352713525159328
+    second: JTJuanArt2_61
+  - first:
+      213: 5556567237273660976
+    second: JTJuanArt2_62
+  - first:
+      213: 603142502871545605
+    second: JTJuanArt2_63
+  - first:
+      213: -35368756681621426
+    second: JTJuanArt2_64
+  - first:
+      213: -6748173005231617274
+    second: JTJuanArt2_65
+  - first:
+      213: 6810776108769119491
+    second: JTJuanArt2_66
+  - first:
+      213: -613511384179595104
+    second: JTJuanArt2_67
+  - first:
+      213: -723546664220088327
+    second: JTJuanArt2_68
+  - first:
+      213: -1166894645337231546
+    second: JTJuanArt2_69
+  - first:
+      213: 5007705887348059151
+    second: JTJuanArt2_70
+  - first:
+      213: 4975110063597349453
+    second: JTJuanArt2_71
+  - first:
+      213: 6063898370355451922
+    second: JTJuanArt2_72
+  - first:
+      213: 6625990692150019303
+    second: JTJuanArt2_73
+  - first:
+      213: -8974453139325814648
+    second: JTJuanArt2_74
+  - first:
+      213: -1023777351917911853
+    second: JTJuanArt2_75
+  - first:
+      213: -7191322692036701200
+    second: JTJuanArt2_76
+  - first:
+      213: 6759382505772438245
+    second: JTJuanArt2_77
+  - first:
+      213: 4785063304624758941
+    second: JTJuanArt2_78
+  - first:
+      213: 5502935774261417065
+    second: JTJuanArt2_79
+  - first:
+      213: -1894815499607564731
+    second: JTJuanArt2_80
+  - first:
+      213: -6043297340667076636
+    second: JTJuanArt2_81
+  - first:
+      213: -6628799633750777489
+    second: JTJuanArt2_82
+  - first:
+      213: -429835862206719874
+    second: JTJuanArt2_83
+  - first:
+      213: -7656019785054421712
+    second: JTJuanArt2_84
+  - first:
+      213: -3281740557461077218
+    second: JTJuanArt2_85
+  - first:
+      213: 4610156358149847872
+    second: JTJuanArt2_86
+  - first:
+      213: -1486235800361870946
+    second: JTJuanArt2_87
+  - first:
+      213: -6998595879039444926
+    second: JTJuanArt2_88
+  - first:
+      213: -7867840523047918903
+    second: JTJuanArt2_89
+  - first:
+      213: -2417955712989444837
+    second: JTJuanArt2_90
+  - first:
+      213: 3400858481442593394
+    second: JTJuanArt2_91
+  - first:
+      213: -1226605201893871087
+    second: JTJuanArt2_92
+  - first:
+      213: 1611916560886166173
+    second: JTJuanArt2_93
+  - first:
+      213: 5874945653715359008
+    second: JTJuanArt2_94
+  - first:
+      213: 273995154573687431
+    second: JTJuanArt2_95
+  - first:
+      213: -4450941634436418340
+    second: JTJuanArt2_96
+  - first:
+      213: 2810408050683866109
+    second: JTJuanArt2_97
+  - first:
+      213: -7724908953131033490
+    second: JTJuanArt2_98
+  - first:
+      213: 8648779293356797580
+    second: JTJuanArt2_99
+  - first:
+      213: -5141207545372659473
+    second: JTJuanArt2_100
+  - first:
+      213: 8248377681128398559
+    second: JTJuanArt2_101
+  - first:
+      213: -5414234158543963804
+    second: JTJuanArt2_102
+  - first:
+      213: -8068708431722944292
+    second: JTJuanArt2_103
+  - first:
+      213: 1105007670433310153
+    second: JTJuanArt2_104
+  - first:
+      213: -7032953362569619641
+    second: JTJuanArt2_105
+  - first:
+      213: -5555379809966025799
+    second: JTJuanArt2_106
+  - first:
+      213: 1551618597491294954
+    second: JTJuanArt2_107
+  - first:
+      213: -1235670742426896220
+    second: JTJuanArt2_108
+  - first:
+      213: -1391418509069885458
+    second: JTJuanArt2_109
+  - first:
+      213: -8050353158439342916
+    second: JTJuanArt2_110
+  - first:
+      213: 8092814406984136186
+    second: JTJuanArt2_111
+  - first:
+      213: -5696224484114695776
+    second: JTJuanArt2_112
+  - first:
+      213: 5529827238905613521
+    second: JTJuanArt2_113
+  - first:
+      213: -1415334023975421979
+    second: JTJuanArt2_114
+  - first:
+      213: -1309801504510850461
+    second: JTJuanArt2_115
+  - first:
+      213: 826907648853498681
+    second: JTJuanArt2_116
+  - first:
+      213: 9052420789945402248
+    second: JTJuanArt2_117
+  - first:
+      213: 2263356459352552643
+    second: JTJuanArt2_118
+  - first:
+      213: 989903551251616245
+    second: JTJuanArt2_119
+  - first:
+      213: -2763568645080455007
+    second: JTJuanArt2_120
+  - first:
+      213: -6147637906449915400
+    second: JTJuanArt2_121
+  - first:
+      213: 5363181843378662198
+    second: JTJuanArt2_122
+  - first:
+      213: -1181982976275008286
+    second: JTJuanArt2_123
+  - first:
+      213: 319783049366892214
+    second: JTJuanArt2_124
+  - first:
+      213: -749590400077539786
+    second: JTJuanArt2_125
+  - first:
+      213: 2636866638127703262
+    second: JTJuanArt2_126
+  - first:
+      213: 5089984380570990685
+    second: JTJuanArt2_127
+  - first:
+      213: 1188801901710881169
+    second: JTJuanArt2_128
+  - first:
+      213: -3421853457093593842
+    second: JTJuanArt2_129
+  - first:
+      213: 8868959075531216627
+    second: JTJuanArt2_130
+  - first:
+      213: 8832573429888456313
+    second: JTJuanArt2_131
+  - first:
+      213: -3224775241018189817
+    second: JTJuanArt2_132
+  - first:
+      213: 4207596001781291277
+    second: JTJuanArt2_133
+  - first:
+      213: 2588564179743493705
+    second: JTJuanArt2_134
+  - first:
+      213: -2345279119876535159
+    second: JTJuanArt2_135
+  - first:
+      213: -6031926350760567402
+    second: JTJuanArt2_136
+  - first:
+      213: -3842533157525226935
+    second: JTJuanArt2_137
+  - first:
+      213: -1681439232478486962
+    second: JTJuanArt2_138
+  - first:
+      213: -7463973153910600997
+    second: JTJuanArt2_139
+  - first:
+      213: 1469116734168789050
+    second: JTJuanArt2_140
+  - first:
+      213: 1906428593392745468
+    second: JTJuanArt2_141
+  - first:
+      213: -7623124256197102728
+    second: JTJuanArt2_142
+  - first:
+      213: 3949129221510551268
+    second: JTJuanArt2_143
+  - first:
+      213: 3107256844961198107
+    second: JTJuanArt2_144
+  - first:
+      213: -5175867082450042562
+    second: JTJuanArt2_145
+  - first:
+      213: 4900732113534091550
+    second: JTJuanArt2_146
+  - first:
+      213: -7629503132261603467
+    second: JTJuanArt2_147
+  - first:
+      213: 8539110657737159449
+    second: JTJuanArt2_148
+  - first:
+      213: 2790979339566589443
+    second: JTJuanArt2_149
+  - first:
+      213: -6376349360888808019
+    second: JTJuanArt2_150
+  - first:
+      213: -919414319856112531
+    second: JTJuanArt2_151
+  - first:
+      213: -5231150159639111105
+    second: JTJuanArt2_152
+  - first:
+      213: -6558360796210175815
+    second: JTJuanArt2_153
+  - first:
+      213: 9076768094781902463
+    second: JTJuanArt2_154
+  - first:
+      213: 7128928475862240369
+    second: JTJuanArt2_155
+  - first:
+      213: 3836626587999958339
+    second: JTJuanArt2_156
+  - first:
+      213: 2344451120818414823
+    second: JTJuanArt2_157
+  - first:
+      213: -358911773496689774
+    second: JTJuanArt2_158
+  - first:
+      213: -334761117270397559
+    second: JTJuanArt2_159
+  - first:
+      213: -9098450968519778418
+    second: JTJuanArt2_160
+  - first:
+      213: -6722145737589370169
+    second: JTJuanArt2_161
+  - first:
+      213: -7512499035790834998
+    second: JTJuanArt2_162
+  - first:
+      213: 2703015751430831841
+    second: JTJuanArt2_163
+  - first:
+      213: -4175613058633240256
+    second: JTJuanArt2_164
+  - first:
+      213: 2828029626848829017
+    second: JTJuanArt2_165
+  - first:
+      213: 6301900645446854441
+    second: JTJuanArt2_166
+  - first:
+      213: 7868959878564432597
+    second: JTJuanArt2_167
+  - first:
+      213: -7737438752466746523
+    second: JTJuanArt2_168
+  - first:
+      213: -2338005113467947565
+    second: JTJuanArt2_169
+  - first:
+      213: -4297976305756586727
+    second: JTJuanArt2_170
+  - first:
+      213: -2679152193837965436
+    second: JTJuanArt2_171
+  - first:
+      213: 5627414218401825112
+    second: JTJuanArt2_172
+  - first:
+      213: 2038560344330313899
+    second: JTJuanArt2_173
+  - first:
+      213: 302088157635176002
+    second: JTJuanArt2_174
+  - first:
+      213: 7635668376682768693
+    second: JTJuanArt2_175
+  - first:
+      213: -7711872537870990067
+    second: JTJuanArt2_176
+  - first:
+      213: -4089617708997387459
+    second: JTJuanArt2_177
+  - first:
+      213: -3933837382206593507
+    second: JTJuanArt2_178
+  - first:
+      213: -69872958202908536
+    second: JTJuanArt2_179
+  - first:
+      213: -592512093338657586
+    second: JTJuanArt2_180
+  - first:
+      213: -8081094650268182232
+    second: JTJuanArt2_181
+  - first:
+      213: 3733400758982289981
+    second: JTJuanArt2_182
+  - first:
+      213: -3165108386989985990
+    second: JTJuanArt2_183
+  - first:
+      213: 8278481292684289137
+    second: JTJuanArt2_184
+  - first:
+      213: 3904201014247270285
+    second: JTJuanArt2_185
+  - first:
+      213: -2197211327829567340
+    second: JTJuanArt2_186
+  - first:
+      213: 2015427974922536936
+    second: JTJuanArt2_187
+  - first:
+      213: 2962303917487516992
+    second: JTJuanArt2_188
+  - first:
+      213: -5286632630229534364
+    second: JTJuanArt2_189
+  - first:
+      213: 2514267130020693769
+    second: JTJuanArt2_190
+  - first:
+      213: -7943885200022565399
+    second: JTJuanArt2_191
+  - first:
+      213: 2174279424853050429
+    second: JTJuanArt2_192
+  - first:
+      213: -7666715027002535624
+    second: JTJuanArt2_193
+  - first:
+      213: 7178739104378536643
+    second: JTJuanArt2_194
+  - first:
+      213: -3987931845996206644
+    second: JTJuanArt2_195
+  - first:
+      213: -4596805912389536166
+    second: JTJuanArt2_196
+  - first:
+      213: 423113922400574491
+    second: JTJuanArt2_197
+  - first:
+      213: 7463324981718296337
+    second: JTJuanArt2_198
+  - first:
+      213: 7070366154857598866
+    second: JTJuanArt2_199
+  - first:
+      213: 1783527179913312687
+    second: JTJuanArt2_200
+  - first:
+      213: -6077645271286450939
+    second: JTJuanArt2_201
+  - first:
+      213: 831016363918483872
+    second: JTJuanArt2_202
+  - first:
+      213: 3364144483144585618
+    second: JTJuanArt2_203
+  - first:
+      213: -5004651496722054622
+    second: JTJuanArt2_204
+  - first:
+      213: -8152774158534096304
+    second: JTJuanArt2_205
+  - first:
+      213: -1904800952079085164
+    second: JTJuanArt2_206
+  - first:
+      213: -9171859891185777747
+    second: JTJuanArt2_207
+  - first:
+      213: -8469264249019836055
+    second: JTJuanArt2_208
+  - first:
+      213: 199893585990786170
+    second: JTJuanArt2_209
+  - first:
+      213: -3321750825371938331
+    second: JTJuanArt2_210
+  - first:
+      213: 2308653424757582408
+    second: JTJuanArt2_211
+  - first:
+      213: 8048490899448252818
+    second: JTJuanArt2_212
+  - first:
+      213: 5294196287820010092
+    second: JTJuanArt2_213
+  - first:
+      213: 3107623054703014883
+    second: JTJuanArt2_214
+  - first:
+      213: 5885989449347609955
+    second: JTJuanArt2_215
+  - first:
+      213: -2621182509424578872
+    second: JTJuanArt2_216
+  - first:
+      213: -8554279549880903168
+    second: JTJuanArt2_217
+  - first:
+      213: 378245729310712763
+    second: JTJuanArt2_218
+  - first:
+      213: -3602003905577289556
+    second: JTJuanArt2_219
+  - first:
+      213: -563068182189889750
+    second: JTJuanArt2_220
+  - first:
+      213: -3195048380313041201
+    second: JTJuanArt2_221
+  - first:
+      213: -6242333040961364520
+    second: JTJuanArt2_222
+  - first:
+      213: -9019255627893979347
+    second: JTJuanArt2_223
+  - first:
+      213: 2776631978850397137
+    second: JTJuanArt2_224
+  - first:
+      213: -2414117482255261603
+    second: JTJuanArt2_225
+  - first:
+      213: -9052079807918593569
+    second: JTJuanArt2_226
+  - first:
+      213: -2348028648751282324
+    second: JTJuanArt2_227
+  - first:
+      213: 8344162723570701486
+    second: JTJuanArt2_228
+  - first:
+      213: 3388561619400317527
+    second: JTJuanArt2_229
+  - first:
+      213: 3168900618507564006
+    second: JTJuanArt2_230
+  - first:
+      213: -5307637808298586551
+    second: JTJuanArt2_231
+  - first:
+      213: 6335125952294618441
+    second: JTJuanArt2_232
+  - first:
+      213: -2890306389692462629
+    second: JTJuanArt2_233
+  - first:
+      213: -599028546914119584
+    second: JTJuanArt2_234
+  - first:
+      213: 7412490921762467401
+    second: JTJuanArt2_235
+  - first:
+      213: -5678768317815847158
+    second: JTJuanArt2_236
+  - first:
+      213: 6454538450397052342
+    second: JTJuanArt2_237
+  - first:
+      213: -1965634509239979005
+    second: JTJuanArt2_238
+  - first:
+      213: -3390427884449180111
+    second: JTJuanArt2_239
+  - first:
+      213: 1221905243669406673
+    second: JTJuanArt2_240
+  - first:
+      213: 2083040068962644580
+    second: JTJuanArt2_241
+  - first:
+      213: -2123071146284719461
+    second: JTJuanArt2_242
+  - first:
+      213: -53179169403844802
+    second: JTJuanArt2_243
+  - first:
+      213: 5397201544008235546
+    second: JTJuanArt2_244
+  - first:
+      213: 2602380990091539798
+    second: JTJuanArt2_245
+  - first:
+      213: -8800486633098554876
+    second: JTJuanArt2_246
+  - first:
+      213: 5038873348246811276
+    second: JTJuanArt2_247
+  - first:
+      213: -5791978021845343600
+    second: JTJuanArt2_248
+  - first:
+      213: 3069623846461818598
+    second: JTJuanArt2_249
+  - first:
+      213: -5885191673814384379
+    second: JTJuanArt2_250
+  - first:
+      213: 4444133260964767479
+    second: JTJuanArt2_251
+  - first:
+      213: -7784175128684083904
+    second: JTJuanArt2_252
+  - first:
+      213: -6821551666489408051
+    second: JTJuanArt2_253
+  - first:
+      213: 1514143206480544246
+    second: JTJuanArt2_254
+  - first:
+      213: 1358999763348656838
+    second: JTJuanArt2_255
+  - first:
+      213: -5559637639832293494
+    second: JTJuanArt2_256
+  - first:
+      213: 5033040730509433392
+    second: JTJuanArt2_257
+  - first:
+      213: -6625233915133396741
+    second: JTJuanArt2_258
+  - first:
+      213: -7843179174419861714
+    second: JTJuanArt2_259
+  - first:
+      213: 3216842998886174866
+    second: JTJuanArt2_260
+  - first:
+      213: 130090370065814518
+    second: JTJuanArt2_261
+  - first:
+      213: -3950214490804422866
+    second: JTJuanArt2_262
+  - first:
+      213: 4341104749651656676
+    second: JTJuanArt2_263
+  - first:
+      213: 2635328913299823109
+    second: JTJuanArt2_264
+  - first:
+      213: 1714481135818204991
+    second: JTJuanArt2_265
+  - first:
+      213: -4308702821153908278
+    second: JTJuanArt2_266
+  - first:
+      213: 6842833702007964541
+    second: JTJuanArt2_267
+  - first:
+      213: 4967633584981299870
+    second: JTJuanArt2_268
+  - first:
+      213: -7710968411834625700
+    second: JTJuanArt2_269
+  - first:
+      213: -6551830572083432488
+    second: JTJuanArt2_270
+  - first:
+      213: -3180895435093935533
+    second: JTJuanArt2_271
+  - first:
+      213: 6961351095871471441
+    second: JTJuanArt2_272
+  - first:
+      213: 7892509090305833485
+    second: JTJuanArt2_273
+  - first:
+      213: 2693728360505639983
+    second: JTJuanArt2_274
+  - first:
+      213: 5234300341730976984
+    second: JTJuanArt2_275
+  - first:
+      213: -2712286568090629644
+    second: JTJuanArt2_276
+  - first:
+      213: 1112473773778424843
+    second: JTJuanArt2_277
+  - first:
+      213: -3856249026514515758
+    second: JTJuanArt2_278
+  - first:
+      213: 2319255091110701551
+    second: JTJuanArt2_279
+  - first:
+      213: -1004944009638823818
+    second: JTJuanArt2_280
+  - first:
+      213: 5414687350654397877
+    second: JTJuanArt2_281
+  - first:
+      213: -3939084608069915782
+    second: JTJuanArt2_282
+  - first:
+      213: 7596469405437035411
+    second: JTJuanArt2_283
+  - first:
+      213: -5598442882000100787
+    second: JTJuanArt2_284
+  - first:
+      213: -6243132167716445157
+    second: JTJuanArt2_285
+  - first:
+      213: 9120908600096608950
+    second: JTJuanArt2_286
+  - first:
+      213: 5472543019622198588
+    second: JTJuanArt2_287
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: JTJuanArt2_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1895
+        width: 62
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0ecd03ba1c6cec0800000000000000
+      internalID: -3546934715504336690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_1
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1895
+        width: 58
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26c5d64735b18950800000000000000
+      internalID: 6449635390387504682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1896
+        width: 120
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70081031f53b9cb0800000000000000
+      internalID: -4856228463178678146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_3
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1896
+        width: 111
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690ed1292726f8470800000000000000
+      internalID: 8399040074286489750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_4
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 1896
+        width: 109
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddc6a7b6e43e71a0800000000000000
+      internalID: -6809947421009326634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_5
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 1896
+        width: 106
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb70cc383c86f790800000000000000
+      internalID: -7496650356546307074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_6
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1896
+        width: 106
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405660ff283f025e0800000000000000
+      internalID: -1936280095819406076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_7
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 1896
+        width: 105
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24aaaac6cdc820c20800000000000000
+      internalID: 3171251965966068290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_8
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1896
+        width: 95
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6b63568c7a15b90800000000000000
+      internalID: -7254833045583776095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_9
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 1896
+        width: 95
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c52cb09887e9e920800000000000000
+      internalID: 3020199598858446273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_10
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 1896
+        width: 95
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9096f455dfe3a8520800000000000000
+      internalID: 2705043783968319753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_11
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 1896
+        width: 95
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71388fdc80c65fc70800000000000000
+      internalID: 9004221815068328727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_12
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 1896
+        width: 94
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc64d7ae4991e7340800000000000000
+      internalID: 4863352774986647245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_13
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 1896
+        width: 93
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4018a140462bfc2e0800000000000000
+      internalID: -2103266358323412732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_14
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 1896
+        width: 93
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af83e716e6bad5800800000000000000
+      internalID: 602826415707928826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_15
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 1896
+        width: 92
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3f8b5dc70abf720800000000000000
+      internalID: 2881072844655621059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_16
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 1896
+        width: 90
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b39f4018ab874c0800000000000000
+      internalID: -4289473581773407388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_17
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 1896
+        width: 90
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94678082a69f83f30800000000000000
+      internalID: 4555665257418749513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_18
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 1896
+        width: 89
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43ab41662593e910800000000000000
+      internalID: 1865498662735160139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_19
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 1896
+        width: 89
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2b73b60b411dbe0800000000000000
+      internalID: -1454358456718347595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_20
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 1896
+        width: 88
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bd52a6c529ac9b0800000000000000
+      internalID: -5059070305781818615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_21
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1742
+        width: 86
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba3a08334bc36dd0800000000000000
+      internalID: -2493926279069680969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_22
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1742
+        width: 86
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60148b346f1be8470800000000000000
+      internalID: 8398846026348773638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_23
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1742
+        width: 85
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa20d16cfb55c380800000000000000
+      internalID: -8951647544798074195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_24
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 1742
+        width: 85
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb67711106c377920800000000000000
+      internalID: 2987923261084890814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_25
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 1742
+        width: 85
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62de983171d5adb0800000000000000
+      internalID: -4781185145172471189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_26
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1742
+        width: 84
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f82f4289672ee160800000000000000
+      internalID: 7056621000247421169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_27
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 1742
+        width: 83
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35f5e0759a6bd6b0800000000000000
+      internalID: -5270501748830243522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_28
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1742
+        width: 83
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4a0674df112c820800000000000000
+      internalID: 2936929686520898722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_29
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 1742
+        width: 83
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b915cbb420decf0800000000000000
+      internalID: -221518282366018708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_30
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1742
+        width: 82
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99927b7b264f6f60800000000000000
+      internalID: 8029713813193529756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_31
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1742
+        width: 81
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5c44e75732be9c0800000000000000
+      internalID: -3896982065022450229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_32
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 1742
+        width: 78
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31884cff202123ff0800000000000000
+      internalID: -57964041112090605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_33
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 1742
+        width: 77
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69eb50447248cf5a0800000000000000
+      internalID: -6486164059140538730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_34
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 1742
+        width: 76
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e984272b5c5d1ed60800000000000000
+      internalID: 7917844664973150366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_35
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1742
+        width: 76
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2be53efdae0af680800000000000000
+      internalID: -8720641587992466641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_36
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 1742
+        width: 76
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdbcf1ee17a297900800000000000000
+      internalID: 682623487338073052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_37
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 1742
+        width: 75
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631f6018e7dffd120800000000000000
+      internalID: 2440948242830520630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_38
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 1742
+        width: 74
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe7c87e772a94d40800000000000000
+      internalID: 5569161050089881333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_39
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 1742
+        width: 74
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6f23c2fae382ba0800000000000000
+      internalID: -6113567572073711892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_40
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 1742
+        width: 73
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d607f67f9b83d9a0800000000000000
+      internalID: -6209465944201820458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_41
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1742
+        width: 72
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52e6f55f8ad2fa20800000000000000
+      internalID: 3094776203114373723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_42
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 1742
+        width: 71
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a208b91b84347f3f0800000000000000
+      internalID: -867150423749066710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_43
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 1742
+        width: 71
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8920e3376288290800000000000000
+      internalID: -7888012470935971616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_44
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 1742
+        width: 70
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754f5615864495170800000000000000
+      internalID: 8167634614046028887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_45
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1742
+        width: 69
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21ea6f43de1ffd80800000000000000
+      internalID: -8214813302381158100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_46
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1589
+        width: 69
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38962c13ea7f95ab0800000000000000
+      internalID: -5018707982196512381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_47
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1589
+        width: 67
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ebca14989972a730800000000000000
+      internalID: 4008900314539936741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_48
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1589
+        width: 63
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d949b7420d8ee50800000000000000
+      internalID: 6838944889272835392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_49
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1589
+        width: 59
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da8c8daefacc9c70800000000000000
+      internalID: 8979274952252099289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_50
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1590
+        width: 123
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb103f85e9bc69910800000000000000
+      internalID: 1843884978412388795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_51
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1590
+        width: 114
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee71c08b2d63fc40800000000000000
+      internalID: 5544895599834398435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_52
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 1590
+        width: 110
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efecdd40012eb3b00800000000000000
+      internalID: 809489116472135422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_53
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 1590
+        width: 103
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46af11a9b74227830800000000000000
+      internalID: 4067353526753426020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_54
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 1590
+        width: 98
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ec0253adabc5930800000000000000
+      internalID: 4133384004376251906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_55
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 1590
+        width: 92
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c646e2cffcf5e36d0800000000000000
+      internalID: -3008862154143144852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_56
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1590
+        width: 91
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403545d3f7f1c6e50800000000000000
+      internalID: 6803847768400220932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_57
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1590
+        width: 91
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b69a244226ba1520800000000000000
+      internalID: 2673649587086595769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_58
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 1590
+        width: 89
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ebc7aa9f8f2d5730800000000000000
+      internalID: 3989397138741644261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_59
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 1590
+        width: 87
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92b64a9a67f1d2e0800000000000000
+      internalID: -2102627513778392418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_60
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 1590
+        width: 86
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74c005f85386bf60800000000000000
+      internalID: 8049765802062169212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_61
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 1590
+        width: 84
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a97ce700c547690800000000000000
+      internalID: -7605352713525159328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_62
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 1590
+        width: 83
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e254c5674ec1d40800000000000000
+      internalID: 5556567237273660976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_63
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 1590
+        width: 83
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507399829eace5800800000000000000
+      internalID: 603142502871545605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_64
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1590
+        width: 83
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4048dd9d48528ff0800000000000000
+      internalID: -35368756681621426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_65
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 1590
+        width: 82
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b0a44b76ca952a0800000000000000
+      internalID: -6748173005231617274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_66
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 1590
+        width: 82
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d86ef29ccb48e50800000000000000
+      internalID: 6810776108769119491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_67
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 1590
+        width: 80
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8215885ae5c77f0800000000000000
+      internalID: -613511384179595104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_68
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 1611
+        width: 59
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f72eb4742275f5f0800000000000000
+      internalID: -723546664220088327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_69
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1437
+        width: 78
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f6e56a08b5ecfe0800000000000000
+      internalID: -1166894645337231546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_70
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1437
+        width: 75
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c630bf8f1fe7540800000000000000
+      internalID: 5007705887348059151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_71
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1437
+        width: 71
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ae03b5e342b0540800000000000000
+      internalID: 4975110063597349453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_72
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 1437
+        width: 70
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2185b1f907b472450800000000000000
+      internalID: 6063898370355451922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_73
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1437
+        width: 67
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e485a2bd6f34fb50800000000000000
+      internalID: 6625990692150019303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_74
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1437
+        width: 63
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88878112b66547380800000000000000
+      internalID: -8974453139325814648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_75
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1438
+        width: 116
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0c7d13cefcac1f0800000000000000
+      internalID: -1023777351917911853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_76
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1438
+        width: 115
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f352f3ec1a433c90800000000000000
+      internalID: -7191322692036701200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_77
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 1438
+        width: 114
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e25e8583962ecd50800000000000000
+      internalID: 6759382505772438245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_78
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 1438
+        width: 108
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d906ae329b5f76240800000000000000
+      internalID: 4785063304624758941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_79
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 1438
+        width: 108
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96414ae4eea5e5c40800000000000000
+      internalID: 5502935774261417065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_80
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 1438
+        width: 106
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e9cfe975344b5e0800000000000000
+      internalID: -1894815499607564731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_81
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 1438
+        width: 102
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4efd9716615e12ca0800000000000000
+      internalID: -6043297340667076636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_82
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 1438
+        width: 102
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61ab0f9ad5c104a0800000000000000
+      internalID: -6628799633750777489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_83
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 1438
+        width: 98
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78d1798f8ae80af0800000000000000
+      internalID: -429835862206719874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_84
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1438
+        width: 98
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03df77e919a50c590800000000000000
+      internalID: -7656019785054421712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_85
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 1438
+        width: 98
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e134a83b95ae472d0800000000000000
+      internalID: -3281740557461077218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_86
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1438
+        width: 98
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04bb78638c09aff30800000000000000
+      internalID: 4610156358149847872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_87
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 1438
+        width: 98
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9956faf964df5be0800000000000000
+      internalID: -1486235800361870946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_88
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 1438
+        width: 96
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248575fc02effde90800000000000000
+      internalID: -6998595879039444926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_89
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 1438
+        width: 95
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c22e4adab0dfc290800000000000000
+      internalID: -7867840523047918903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_90
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1286
+        width: 95
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1543a40712b17ed0800000000000000
+      internalID: -2417955712989444837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_91
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1286
+        width: 95
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a92c535c6423f20800000000000000
+      internalID: 3400858481442593394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_92
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 1286
+        width: 92
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112387551193afee0800000000000000
+      internalID: -1226605201893871087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_93
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1286
+        width: 92
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d927033629dae5610800000000000000
+      internalID: 1611916560886166173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_94
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1286
+        width: 91
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025dd6cf1fff78150800000000000000
+      internalID: 5874945653715359008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_95
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 1286
+        width: 89
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78afa82342d6dc300800000000000000
+      internalID: 273995154573687431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_96
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 1286
+        width: 88
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4bb636a241b32c0800000000000000
+      internalID: -4450941634436418340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_97
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1286
+        width: 87
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbe8ee5b33900720800000000000000
+      internalID: 2810408050683866109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_98
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1286
+        width: 85
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cd3664c3c9bc490800000000000000
+      internalID: -7724908953131033490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_99
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 1286
+        width: 84
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e2941b1f2a60870800000000000000
+      internalID: 8648779293356797580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_100
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1286
+        width: 82
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0318d0af2c6a8b0800000000000000
+      internalID: -5141207545372659473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_101
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 1286
+        width: 81
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde1be89ccf187270800000000000000
+      internalID: 8248377681128398559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_102
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 1286
+        width: 79
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4697339f7b6ccd4b0800000000000000
+      internalID: -5414234158543963804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_103
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 1286
+        width: 78
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd864f26e60360090800000000000000
+      internalID: -8068708431722944292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_104
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 1286
+        width: 78
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c562462f96c55f00800000000000000
+      internalID: 1105007670433310153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_105
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 1286
+        width: 78
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747162ecd2ee56e90800000000000000
+      internalID: -7032953362569619641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_106
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 1286
+        width: 77
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3199a1f7357e2b0800000000000000
+      internalID: -5555379809966025799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_107
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 1286
+        width: 75
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2cb52c4e4788510800000000000000
+      internalID: 1551618597491294954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_108
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 1286
+        width: 73
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a83d42b1040adee0800000000000000
+      internalID: -1235670742426896220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_109
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1286
+        width: 72
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef5cf0fc30b0bce0800000000000000
+      internalID: -1391418509069885458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_110
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 1287
+        width: 120
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc67ca7476674090800000000000000
+      internalID: -8050353158439342916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_111
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 1287
+        width: 119
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5f37953d37f4070800000000000000
+      internalID: 8092814406984136186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_112
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 1292
+        width: 60
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9f577f202f2f0b0800000000000000
+      internalID: -5696224484114695776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_113
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1136
+        width: 116
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc8f345394edbc40800000000000000
+      internalID: 5529827238905613521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_114
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 1136
+        width: 105
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7bb663439bb5ce0800000000000000
+      internalID: -1415334023975421979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_115
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1136
+        width: 101
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36acb55a876a2dde0800000000000000
+      internalID: -1309801504510850461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_116
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1136
+        width: 99
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b57ff1024c97b00800000000000000
+      internalID: 826907648853498681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_117
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 1136
+        width: 98
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8838e062fb8a0ad70800000000000000
+      internalID: 9052420789945402248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_118
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1136
+        width: 98
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c47bcf35be096f10800000000000000
+      internalID: 2263356459352552643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_119
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 1136
+        width: 95
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1104ef808dcbd00800000000000000
+      internalID: 989903551251616245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_120
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 1136
+        width: 95
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8629595f4d5a9d0800000000000000
+      internalID: -2763568645080455007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_121
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 1136
+        width: 93
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1a35a45e33faaa0800000000000000
+      internalID: -6147637906449915400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_122
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1136
+        width: 92
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63be860a879dd6a40800000000000000
+      internalID: 5363181843378662198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_123
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1136
+        width: 92
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4b198deb0c89fe0800000000000000
+      internalID: -1181982976275008286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_124
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 1136
+        width: 92
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be64b63df8107400800000000000000
+      internalID: 319783049366892214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_125
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 1136
+        width: 92
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636d55ca08be895f0800000000000000
+      internalID: -749590400077539786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_126
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 1136
+        width: 90
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed42ea59c38089420800000000000000
+      internalID: 2636866638127703262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_127
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 1136
+        width: 87
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58783483d143a640800000000000000
+      internalID: 5089984380570990685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_128
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 1136
+        width: 86
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19139c3f7097f7010800000000000000
+      internalID: 1188801901710881169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_129
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 1136
+        width: 86
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e057e7819622380d0800000000000000
+      internalID: -3421853457093593842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_130
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 1136
+        width: 83
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6d3881a4fd41b70800000000000000
+      internalID: 8868959075531216627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_131
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 1136
+        width: 83
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9761e0dccba939a70800000000000000
+      internalID: 8832573429888456313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_132
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 1136
+        width: 83
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708d2aef00c4f33d0800000000000000
+      internalID: -3224775241018189817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_133
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 1136
+        width: 83
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0917845542646a30800000000000000
+      internalID: 4207596001781291277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_134
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 986
+        width: 82
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e49eb186d6ce320800000000000000
+      internalID: 2588564179743493705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_135
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 986
+        width: 78
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c4e98f015e37fd0800000000000000
+      internalID: -2345279119876535159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_136
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 986
+        width: 78
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d199741fa4a4ca0800000000000000
+      internalID: -6031926350760567402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_137
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 986
+        width: 78
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a7c0ca3749caac0800000000000000
+      internalID: -3842533157525226935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_138
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 986
+        width: 78
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ed6bc3de35aa8e0800000000000000
+      internalID: -1681439232478486962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_139
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 986
+        width: 77
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda4b1c56f3aa6890800000000000000
+      internalID: -7463973153910600997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_140
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 986
+        width: 76
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3076b1d2e9536410800000000000000
+      internalID: 1469116734168789050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_141
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 986
+        width: 76
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb72da74bef47a10800000000000000
+      internalID: 1906428593392745468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_142
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 986
+        width: 73
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87335b6c0e8353690800000000000000
+      internalID: -7623124256197102728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_143
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 986
+        width: 71
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e650448a102ec630800000000000000
+      internalID: 3949129221510551268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_144
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 987
+        width: 126
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1030d533a13f1b20800000000000000
+      internalID: 3107256844961198107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_145
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 987
+        width: 117
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e318de9bf40ab28b0800000000000000
+      internalID: -5175867082450042562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_146
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 987
+        width: 111
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e118c8e54e5e20440800000000000000
+      internalID: 4900732113534091550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_147
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 987
+        width: 108
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57721d4f25f8e1690800000000000000
+      internalID: -7629503132261603467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_148
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 987
+        width: 101
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913fc2ca6e3018670800000000000000
+      internalID: 8539110657737159449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_149
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 987
+        width: 99
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306225e0cec8bb620800000000000000
+      internalID: 2790979339566589443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_150
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 987
+        width: 98
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadfe642a08a287a0800000000000000
+      internalID: -6376349360888808019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_151
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 987
+        width: 94
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ca19f1c859d33f0800000000000000
+      internalID: -919414319856112531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_152
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 987
+        width: 93
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a9bf745a83767b0800000000000000
+      internalID: -5231150159639111105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_153
+      rect:
+        serializedVersion: 2
+        x: 1773
+        y: 987
+        width: 93
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b06b018a950cf4a0800000000000000
+      internalID: -6558360796210175815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_154
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 987
+        width: 92
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e031ecd7827fd70800000000000000
+      internalID: 9076768094781902463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_155
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 987
+        width: 82
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c8fe89daa0fe260800000000000000
+      internalID: 7128928475862240369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_156
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 837
+        width: 91
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3457e81fd8f6e3530800000000000000
+      internalID: 3836626587999958339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_157
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 837
+        width: 89
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4e5a97fd9298020800000000000000
+      internalID: 2344451120818414823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_158
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 837
+        width: 87
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b3603c4a3e40bf0800000000000000
+      internalID: -358911773496689774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_159
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 837
+        width: 87
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d2c789980ba5bf0800000000000000
+      internalID: -334761117270397559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_160
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 837
+        width: 81
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8fd11fbc0fcbb180800000000000000
+      internalID: -9098450968519778418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_161
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 837
+        width: 81
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2549e211426b2a0800000000000000
+      internalID: -6722145737589370169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_162
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 837
+        width: 77
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2093c0eed3eb790800000000000000
+      internalID: -7512499035790834998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_163
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 837
+        width: 76
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eef156318a038520800000000000000
+      internalID: 2703015751430831841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_164
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 837
+        width: 73
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041fea8eb0e3d06c0800000000000000
+      internalID: -4175613058633240256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_165
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 837
+        width: 70
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95eda9a46fd2f3720800000000000000
+      internalID: 2828029626848829017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_166
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 838
+        width: 122
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9272aa58f39d47750800000000000000
+      internalID: 6301900645446854441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_167
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 838
+        width: 122
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da42a96159243d60800000000000000
+      internalID: 7868959878564432597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_168
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 838
+        width: 119
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563c0e703781f9490800000000000000
+      internalID: -7737438752466746523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_169
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 838
+        width: 108
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d532b09cbcbd8fd0800000000000000
+      internalID: -2338005113467947565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_170
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 838
+        width: 105
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d355252558a54c0800000000000000
+      internalID: -4297976305756586727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_171
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 838
+        width: 99
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f5413464db1dad0800000000000000
+      internalID: -2679152193837965436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_172
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 838
+        width: 98
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851c2d39a67981e40800000000000000
+      internalID: 5627414218401825112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_173
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 838
+        width: 98
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0a10915db6a4c10800000000000000
+      internalID: 2038560344330313899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_174
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 838
+        width: 92
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24662be249b313400800000000000000
+      internalID: 302088157635176002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_175
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 838
+        width: 88
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5392cdedee757f960800000000000000
+      internalID: 7635668376682768693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_176
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 838
+        width: 87
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d050c1b39cce9f490800000000000000
+      internalID: -7711872537870990067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_177
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 689
+        width: 84
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b50148c52ce37c0800000000000000
+      internalID: -4089617708997387459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_178
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 689
+        width: 84
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d166c654eb33869c0800000000000000
+      internalID: -3933837382206593507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_179
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 689
+        width: 84
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880f8ea2ae2c70ff0800000000000000
+      internalID: -69872958202908536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_180
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 689
+        width: 83
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc1d6fe369f6c7f0800000000000000
+      internalID: -592512093338657586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_181
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 689
+        width: 82
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82994762b3f2adf80800000000000000
+      internalID: -8081094650268182232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_182
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 689
+        width: 82
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a205bb534bfc330800000000000000
+      internalID: 3733400758982289981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_183
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 689
+        width: 81
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f2ad501b64314d0800000000000000
+      internalID: -3165108386989985990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_184
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 689
+        width: 80
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174e92adfd213e270800000000000000
+      internalID: 8278481292684289137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_185
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 689
+        width: 78
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87ade913228e2630800000000000000
+      internalID: 3904201014247270285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_186
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 689
+        width: 78
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498114c40ffe181e0800000000000000
+      internalID: -2197211327829567340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_187
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 689
+        width: 77
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e784a3a01d38fb10800000000000000
+      internalID: 2015427974922536936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_188
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 689
+        width: 72
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d679ec7b73c1920800000000000000
+      internalID: 2962303917487516992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_189
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 689
+        width: 71
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469fd21f1ab12a6b0800000000000000
+      internalID: -5286632630229534364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_190
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 689
+        width: 70
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907035332a874e220800000000000000
+      internalID: 2514267130020693769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_191
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 690
+        width: 110
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed0c24cf76a1c190800000000000000
+      internalID: -7943885200022565399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_192
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 690
+        width: 103
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d348ec8fd979c2e10800000000000000
+      internalID: 2174279424853050429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_193
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 690
+        width: 101
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8315d5d8d4b5a9590800000000000000
+      internalID: -7666715027002535624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_194
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 690
+        width: 101
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c240bb4e2100a360800000000000000
+      internalID: 7178739104378536643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_195
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 690
+        width: 100
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5ade27d1508a8c0800000000000000
+      internalID: -3987931845996206644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_196
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 690
+        width: 91
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a563b9aa06dd430c0800000000000000
+      internalID: -4596805912389536166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_197
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 690
+        width: 86
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c5534eed33fd500800000000000000
+      internalID: 423113922400574491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_198
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 690
+        width: 85
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1172e9a478e039760800000000000000
+      internalID: 7463324981718296337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_199
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 690
+        width: 85
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f4b34be8cfe1260800000000000000
+      internalID: 7070366154857598866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_200
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 542
+        width: 81
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9bcf5458c50c810800000000000000
+      internalID: 1783527179913312687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_201
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 542
+        width: 78
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505732693ddd7aba0800000000000000
+      internalID: -6077645271286450939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_202
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 542
+        width: 78
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1e5e5eafc588b00800000000000000
+      internalID: 831016363918483872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_203
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 542
+        width: 78
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2915cea5597dfae20800000000000000
+      internalID: 3364144483144585618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_204
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 542
+        width: 77
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2224141caf7eb8ab0800000000000000
+      internalID: -5004651496722054622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_205
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 542
+        width: 73
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a479a19178bde80800000000000000
+      internalID: -8152774158534096304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_206
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 542
+        width: 73
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491108b40a9c095e0800000000000000
+      internalID: -1904800952079085164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_207
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 542
+        width: 73
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da30838060207b080800000000000000
+      internalID: -9171859891185777747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_208
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 542
+        width: 71
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969d140a901277a80800000000000000
+      internalID: -8469264249019836055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_209
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 543
+        width: 122
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c1cd9482a26c200800000000000000
+      internalID: 199893585990786170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_210
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 543
+        width: 121
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e158554935c6e1d0800000000000000
+      internalID: -3321750825371938331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_211
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 543
+        width: 119
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a2a2cde0cf90020800000000000000
+      internalID: 2308653424757582408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_212
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 543
+        width: 110
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299c39f84dbf1bf60800000000000000
+      internalID: 8048490899448252818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_213
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 543
+        width: 109
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6214b25973c87940800000000000000
+      internalID: 5294196287820010092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_214
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 543
+        width: 109
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3336f04be702b20800000000000000
+      internalID: 3107623054703014883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_215
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 543
+        width: 101
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365bf08083c3fa150800000000000000
+      internalID: 5885989449347609955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_216
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 543
+        width: 100
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cee7423560bf9bd0800000000000000
+      internalID: -2621182509424578872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_217
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 543
+        width: 99
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ad5f76218194980800000000000000
+      internalID: -8554279549880903168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_218
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 543
+        width: 97
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3af5d9c7ccf3500800000000000000
+      internalID: 378245729310712763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_219
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 543
+        width: 94
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8fe78388c130ec0800000000000000
+      internalID: -3602003905577289556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_220
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 543
+        width: 94
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a272f38b8749f28f0800000000000000
+      internalID: -563068182189889750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_221
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 396
+        width: 93
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6014b1d68e8a3d0800000000000000
+      internalID: -3195048380313041201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_222
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 396
+        width: 92
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd50db2c27ce59a0800000000000000
+      internalID: -6242333040961364520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_223
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 396
+        width: 92
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27cfe0eaca25d280800000000000000
+      internalID: -9019255627893979347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_224
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 396
+        width: 91
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db2e53d214988620800000000000000
+      internalID: 2776631978850397137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_225
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 396
+        width: 91
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d506d10c0f45f7ed0800000000000000
+      internalID: -2414117482255261603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_226
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 396
+        width: 90
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9a68aef5d806280800000000000000
+      internalID: -9052079807918593569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_227
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 396
+        width: 90
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c674db462602a6fd0800000000000000
+      internalID: -2348028648751282324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_228
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 396
+        width: 88
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4dc7ea9cb6cc370800000000000000
+      internalID: 8344162723570701486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_229
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 396
+        width: 88
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ad0e7e6d6960f20800000000000000
+      internalID: 3388561619400317527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_230
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 396
+        width: 87
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3b8aea2523afb20800000000000000
+      internalID: 3168900618507564006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_231
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 396
+        width: 85
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e0eefc88b7756b0800000000000000
+      internalID: -5307637808298586551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_232
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 396
+        width: 84
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94501e91d73eae750800000000000000
+      internalID: 6335125952294618441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_233
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 396
+        width: 84
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9c65ee6a193e7d0800000000000000
+      internalID: -2890306389692462629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_234
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 396
+        width: 83
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0609ddad5b2dfa7f0800000000000000
+      internalID: -599028546914119584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_235
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 396
+        width: 82
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ea57468357ed660800000000000000
+      internalID: 7412490921762467401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_236
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 396
+        width: 81
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0708d66d46f031b0800000000000000
+      internalID: -5678768317815847158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_237
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 396
+        width: 78
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd3405e580239950800000000000000
+      internalID: 6454538450397052342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_238
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 396
+        width: 75
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304708604d9a8b4e0800000000000000
+      internalID: -1965634509239979005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_239
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 396
+        width: 70
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136d3d66dc7c2f0d0800000000000000
+      internalID: -3390427884449180111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_240
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 397
+        width: 121
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d32a1e585415f010800000000000000
+      internalID: 1221905243669406673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_241
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 397
+        width: 110
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4627c6308e178ec10800000000000000
+      internalID: 2083040068962644580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_242
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 397
+        width: 110
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9261dc7a065982e0800000000000000
+      internalID: -2123071146284719461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_243
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 251
+        width: 99
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37cb32c3d1134ff0800000000000000
+      internalID: -53179169403844802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_244
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 251
+        width: 94
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1afccb6536b6ea40800000000000000
+      internalID: 5397201544008235546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_245
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 251
+        width: 91
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655b2a4f8b38d1420800000000000000
+      internalID: 2602380990091539798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_246
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 251
+        width: 90
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402569fb8046ed580800000000000000
+      internalID: -8800486633098554876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_247
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 251
+        width: 88
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c823f66fc9cade540800000000000000
+      internalID: 5038873348246811276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_248
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 251
+        width: 82
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092e9052da2ce9fa0800000000000000
+      internalID: -5791978021845343600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_249
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 251
+        width: 81
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6cc62ff9e799a20800000000000000
+      internalID: 3069623846461818598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_250
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 251
+        width: 80
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501053f8a59935ea0800000000000000
+      internalID: -5885191673814384379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_251
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 251
+        width: 76
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6ad42a7abbcad30800000000000000
+      internalID: 4444133260964767479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_252
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 251
+        width: 72
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045ca5976fd09f390800000000000000
+      internalID: -7784175128684083904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_253
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 251
+        width: 70
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5cce5c6eaf451a0800000000000000
+      internalID: -6821551666489408051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_254
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 252
+        width: 127
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f108595931530510800000000000000
+      internalID: 1514143206480544246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_255
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 252
+        width: 110
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c29c30a5132cd210800000000000000
+      internalID: 1358999763348656838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_256
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 252
+        width: 110
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8fa7e5d50338d2b0800000000000000
+      internalID: -5559637639832293494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_257
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 252
+        width: 95
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a5612d0e3f8d540800000000000000
+      internalID: 5033040730509433392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_258
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 252
+        width: 92
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf87a9e2bd07e04a0800000000000000
+      internalID: -6625233915133396741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_259
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 252
+        width: 90
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f66f6881e672390800000000000000
+      internalID: -7843179174419861714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_260
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 252
+        width: 88
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29010d6f9a584ac20800000000000000
+      internalID: 3216842998886174866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_261
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 252
+        width: 87
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3d878908c2ec100800000000000000
+      internalID: 130090370065814518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_262
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 252
+        width: 85
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27700989d40e29c0800000000000000
+      internalID: -3950214490804422866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_263
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 252
+        width: 85
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef7fb705c3be3c30800000000000000
+      internalID: 4341104749651656676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_264
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 252
+        width: 82
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a5d8f1fa1929420800000000000000
+      internalID: 2635328913299823109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_265
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 107
+        width: 81
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f376d82628f0bc710800000000000000
+      internalID: 1714481135818204991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_266
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 107
+        width: 80
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9d566dc996434c0800000000000000
+      internalID: -4308702821153908278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_267
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 107
+        width: 80
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7381414ff0a6fe50800000000000000
+      internalID: 6842833702007964541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_268
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 107
+        width: 78
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e925c170d6490f440800000000000000
+      internalID: 4967633584981299870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_269
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 107
+        width: 76
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51d65a75132df490800000000000000
+      internalID: -7710968411834625700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_270
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 107
+        width: 76
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d33c6acec83315a0800000000000000
+      internalID: -6551830572083432488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_271
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 107
+        width: 72
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a709374703bd3d0800000000000000
+      internalID: -3180895435093935533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_272
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 108
+        width: 87
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ff13a50ffab9060800000000000000
+      internalID: 6961351095871471441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_273
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 108
+        width: 85
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a783a8333d78d60800000000000000
+      internalID: 7892509090305833485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_274
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 108
+        width: 85
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2485510cab026520800000000000000
+      internalID: 2693728360505639983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_275
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 108
+        width: 85
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4a494ad68f3a840800000000000000
+      internalID: 5234300341730976984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_276
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 108
+        width: 81
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f905e39cb50c5ad0800000000000000
+      internalID: -2712286568090629644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_277
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 108
+        width: 81
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04500cc00d407f00800000000000000
+      internalID: 1112473773778424843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_278
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 108
+        width: 81
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8082111f9db7ac0800000000000000
+      internalID: -3856249026514515758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_279
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 108
+        width: 76
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe96b29a736af2020800000000000000
+      internalID: 2319255091110701551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_280
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 108
+        width: 75
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67832566fb8bd02f0800000000000000
+      internalID: -1004944009638823818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_281
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 109
+        width: 113
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd6e890575d42b40800000000000000
+      internalID: 5414687350654397877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_282
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 109
+        width: 112
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ba8cb4b6f8559c0800000000000000
+      internalID: -3939084608069915782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_283
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 109
+        width: 92
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393823a2da41c6960800000000000000
+      internalID: 7596469405437035411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_284
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 109
+        width: 91
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42e1135cd55e42b0800000000000000
+      internalID: -5598442882000100787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_285
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 109
+        width: 90
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b146279fe50fb59a0800000000000000
+      internalID: -6243132167716445157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_286
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 109
+        width: 89
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b250911c0af39e70800000000000000
+      internalID: 9120908600096608950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTJuanArt2_287
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 109
+        width: 88
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3def9ea1e062fb40800000000000000
+      internalID: 5472543019622198588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      JTJuanArt2_0: -3546934715504336690
+      JTJuanArt2_1: 6449635390387504682
+      JTJuanArt2_10: 2705043783968319753
+      JTJuanArt2_100: -5141207545372659473
+      JTJuanArt2_101: 8248377681128398559
+      JTJuanArt2_102: -5414234158543963804
+      JTJuanArt2_103: -8068708431722944292
+      JTJuanArt2_104: 1105007670433310153
+      JTJuanArt2_105: -7032953362569619641
+      JTJuanArt2_106: -5555379809966025799
+      JTJuanArt2_107: 1551618597491294954
+      JTJuanArt2_108: -1235670742426896220
+      JTJuanArt2_109: -1391418509069885458
+      JTJuanArt2_11: 9004221815068328727
+      JTJuanArt2_110: -8050353158439342916
+      JTJuanArt2_111: 8092814406984136186
+      JTJuanArt2_112: -5696224484114695776
+      JTJuanArt2_113: 5529827238905613521
+      JTJuanArt2_114: -1415334023975421979
+      JTJuanArt2_115: -1309801504510850461
+      JTJuanArt2_116: 826907648853498681
+      JTJuanArt2_117: 9052420789945402248
+      JTJuanArt2_118: 2263356459352552643
+      JTJuanArt2_119: 989903551251616245
+      JTJuanArt2_12: 4863352774986647245
+      JTJuanArt2_120: -2763568645080455007
+      JTJuanArt2_121: -6147637906449915400
+      JTJuanArt2_122: 5363181843378662198
+      JTJuanArt2_123: -1181982976275008286
+      JTJuanArt2_124: 319783049366892214
+      JTJuanArt2_125: -749590400077539786
+      JTJuanArt2_126: 2636866638127703262
+      JTJuanArt2_127: 5089984380570990685
+      JTJuanArt2_128: 1188801901710881169
+      JTJuanArt2_129: -3421853457093593842
+      JTJuanArt2_13: -2103266358323412732
+      JTJuanArt2_130: 8868959075531216627
+      JTJuanArt2_131: 8832573429888456313
+      JTJuanArt2_132: -3224775241018189817
+      JTJuanArt2_133: 4207596001781291277
+      JTJuanArt2_134: 2588564179743493705
+      JTJuanArt2_135: -2345279119876535159
+      JTJuanArt2_136: -6031926350760567402
+      JTJuanArt2_137: -3842533157525226935
+      JTJuanArt2_138: -1681439232478486962
+      JTJuanArt2_139: -7463973153910600997
+      JTJuanArt2_14: 602826415707928826
+      JTJuanArt2_140: 1469116734168789050
+      JTJuanArt2_141: 1906428593392745468
+      JTJuanArt2_142: -7623124256197102728
+      JTJuanArt2_143: 3949129221510551268
+      JTJuanArt2_144: 3107256844961198107
+      JTJuanArt2_145: -5175867082450042562
+      JTJuanArt2_146: 4900732113534091550
+      JTJuanArt2_147: -7629503132261603467
+      JTJuanArt2_148: 8539110657737159449
+      JTJuanArt2_149: 2790979339566589443
+      JTJuanArt2_15: 2881072844655621059
+      JTJuanArt2_150: -6376349360888808019
+      JTJuanArt2_151: -919414319856112531
+      JTJuanArt2_152: -5231150159639111105
+      JTJuanArt2_153: -6558360796210175815
+      JTJuanArt2_154: 9076768094781902463
+      JTJuanArt2_155: 7128928475862240369
+      JTJuanArt2_156: 3836626587999958339
+      JTJuanArt2_157: 2344451120818414823
+      JTJuanArt2_158: -358911773496689774
+      JTJuanArt2_159: -334761117270397559
+      JTJuanArt2_16: -4289473581773407388
+      JTJuanArt2_160: -9098450968519778418
+      JTJuanArt2_161: -6722145737589370169
+      JTJuanArt2_162: -7512499035790834998
+      JTJuanArt2_163: 2703015751430831841
+      JTJuanArt2_164: -4175613058633240256
+      JTJuanArt2_165: 2828029626848829017
+      JTJuanArt2_166: 6301900645446854441
+      JTJuanArt2_167: 7868959878564432597
+      JTJuanArt2_168: -7737438752466746523
+      JTJuanArt2_169: -2338005113467947565
+      JTJuanArt2_17: 4555665257418749513
+      JTJuanArt2_170: -4297976305756586727
+      JTJuanArt2_171: -2679152193837965436
+      JTJuanArt2_172: 5627414218401825112
+      JTJuanArt2_173: 2038560344330313899
+      JTJuanArt2_174: 302088157635176002
+      JTJuanArt2_175: 7635668376682768693
+      JTJuanArt2_176: -7711872537870990067
+      JTJuanArt2_177: -4089617708997387459
+      JTJuanArt2_178: -3933837382206593507
+      JTJuanArt2_179: -69872958202908536
+      JTJuanArt2_18: 1865498662735160139
+      JTJuanArt2_180: -592512093338657586
+      JTJuanArt2_181: -8081094650268182232
+      JTJuanArt2_182: 3733400758982289981
+      JTJuanArt2_183: -3165108386989985990
+      JTJuanArt2_184: 8278481292684289137
+      JTJuanArt2_185: 3904201014247270285
+      JTJuanArt2_186: -2197211327829567340
+      JTJuanArt2_187: 2015427974922536936
+      JTJuanArt2_188: 2962303917487516992
+      JTJuanArt2_189: -5286632630229534364
+      JTJuanArt2_19: -1454358456718347595
+      JTJuanArt2_190: 2514267130020693769
+      JTJuanArt2_191: -7943885200022565399
+      JTJuanArt2_192: 2174279424853050429
+      JTJuanArt2_193: -7666715027002535624
+      JTJuanArt2_194: 7178739104378536643
+      JTJuanArt2_195: -3987931845996206644
+      JTJuanArt2_196: -4596805912389536166
+      JTJuanArt2_197: 423113922400574491
+      JTJuanArt2_198: 7463324981718296337
+      JTJuanArt2_199: 7070366154857598866
+      JTJuanArt2_2: -4856228463178678146
+      JTJuanArt2_20: -5059070305781818615
+      JTJuanArt2_200: 1783527179913312687
+      JTJuanArt2_201: -6077645271286450939
+      JTJuanArt2_202: 831016363918483872
+      JTJuanArt2_203: 3364144483144585618
+      JTJuanArt2_204: -5004651496722054622
+      JTJuanArt2_205: -8152774158534096304
+      JTJuanArt2_206: -1904800952079085164
+      JTJuanArt2_207: -9171859891185777747
+      JTJuanArt2_208: -8469264249019836055
+      JTJuanArt2_209: 199893585990786170
+      JTJuanArt2_21: -2493926279069680969
+      JTJuanArt2_210: -3321750825371938331
+      JTJuanArt2_211: 2308653424757582408
+      JTJuanArt2_212: 8048490899448252818
+      JTJuanArt2_213: 5294196287820010092
+      JTJuanArt2_214: 3107623054703014883
+      JTJuanArt2_215: 5885989449347609955
+      JTJuanArt2_216: -2621182509424578872
+      JTJuanArt2_217: -8554279549880903168
+      JTJuanArt2_218: 378245729310712763
+      JTJuanArt2_219: -3602003905577289556
+      JTJuanArt2_22: 8398846026348773638
+      JTJuanArt2_220: -563068182189889750
+      JTJuanArt2_221: -3195048380313041201
+      JTJuanArt2_222: -6242333040961364520
+      JTJuanArt2_223: -9019255627893979347
+      JTJuanArt2_224: 2776631978850397137
+      JTJuanArt2_225: -2414117482255261603
+      JTJuanArt2_226: -9052079807918593569
+      JTJuanArt2_227: -2348028648751282324
+      JTJuanArt2_228: 8344162723570701486
+      JTJuanArt2_229: 3388561619400317527
+      JTJuanArt2_23: -8951647544798074195
+      JTJuanArt2_230: 3168900618507564006
+      JTJuanArt2_231: -5307637808298586551
+      JTJuanArt2_232: 6335125952294618441
+      JTJuanArt2_233: -2890306389692462629
+      JTJuanArt2_234: -599028546914119584
+      JTJuanArt2_235: 7412490921762467401
+      JTJuanArt2_236: -5678768317815847158
+      JTJuanArt2_237: 6454538450397052342
+      JTJuanArt2_238: -1965634509239979005
+      JTJuanArt2_239: -3390427884449180111
+      JTJuanArt2_24: 2987923261084890814
+      JTJuanArt2_240: 1221905243669406673
+      JTJuanArt2_241: 2083040068962644580
+      JTJuanArt2_242: -2123071146284719461
+      JTJuanArt2_243: -53179169403844802
+      JTJuanArt2_244: 5397201544008235546
+      JTJuanArt2_245: 2602380990091539798
+      JTJuanArt2_246: -8800486633098554876
+      JTJuanArt2_247: 5038873348246811276
+      JTJuanArt2_248: -5791978021845343600
+      JTJuanArt2_249: 3069623846461818598
+      JTJuanArt2_25: -4781185145172471189
+      JTJuanArt2_250: -5885191673814384379
+      JTJuanArt2_251: 4444133260964767479
+      JTJuanArt2_252: -7784175128684083904
+      JTJuanArt2_253: -6821551666489408051
+      JTJuanArt2_254: 1514143206480544246
+      JTJuanArt2_255: 1358999763348656838
+      JTJuanArt2_256: -5559637639832293494
+      JTJuanArt2_257: 5033040730509433392
+      JTJuanArt2_258: -6625233915133396741
+      JTJuanArt2_259: -7843179174419861714
+      JTJuanArt2_26: 7056621000247421169
+      JTJuanArt2_260: 3216842998886174866
+      JTJuanArt2_261: 130090370065814518
+      JTJuanArt2_262: -3950214490804422866
+      JTJuanArt2_263: 4341104749651656676
+      JTJuanArt2_264: 2635328913299823109
+      JTJuanArt2_265: 1714481135818204991
+      JTJuanArt2_266: -4308702821153908278
+      JTJuanArt2_267: 6842833702007964541
+      JTJuanArt2_268: 4967633584981299870
+      JTJuanArt2_269: -7710968411834625700
+      JTJuanArt2_27: -5270501748830243522
+      JTJuanArt2_270: -6551830572083432488
+      JTJuanArt2_271: -3180895435093935533
+      JTJuanArt2_272: 6961351095871471441
+      JTJuanArt2_273: 7892509090305833485
+      JTJuanArt2_274: 2693728360505639983
+      JTJuanArt2_275: 5234300341730976984
+      JTJuanArt2_276: -2712286568090629644
+      JTJuanArt2_277: 1112473773778424843
+      JTJuanArt2_278: -3856249026514515758
+      JTJuanArt2_279: 2319255091110701551
+      JTJuanArt2_28: 2936929686520898722
+      JTJuanArt2_280: -1004944009638823818
+      JTJuanArt2_281: 5414687350654397877
+      JTJuanArt2_282: -3939084608069915782
+      JTJuanArt2_283: 7596469405437035411
+      JTJuanArt2_284: -5598442882000100787
+      JTJuanArt2_285: -6243132167716445157
+      JTJuanArt2_286: 9120908600096608950
+      JTJuanArt2_287: 5472543019622198588
+      JTJuanArt2_29: -221518282366018708
+      JTJuanArt2_3: 8399040074286489750
+      JTJuanArt2_30: 8029713813193529756
+      JTJuanArt2_31: -3896982065022450229
+      JTJuanArt2_32: -57964041112090605
+      JTJuanArt2_33: -6486164059140538730
+      JTJuanArt2_34: 7917844664973150366
+      JTJuanArt2_35: -8720641587992466641
+      JTJuanArt2_36: 682623487338073052
+      JTJuanArt2_37: 2440948242830520630
+      JTJuanArt2_38: 5569161050089881333
+      JTJuanArt2_39: -6113567572073711892
+      JTJuanArt2_4: -6809947421009326634
+      JTJuanArt2_40: -6209465944201820458
+      JTJuanArt2_41: 3094776203114373723
+      JTJuanArt2_42: -867150423749066710
+      JTJuanArt2_43: -7888012470935971616
+      JTJuanArt2_44: 8167634614046028887
+      JTJuanArt2_45: -8214813302381158100
+      JTJuanArt2_46: -5018707982196512381
+      JTJuanArt2_47: 4008900314539936741
+      JTJuanArt2_48: 6838944889272835392
+      JTJuanArt2_49: 8979274952252099289
+      JTJuanArt2_5: -7496650356546307074
+      JTJuanArt2_50: 1843884978412388795
+      JTJuanArt2_51: 5544895599834398435
+      JTJuanArt2_52: 809489116472135422
+      JTJuanArt2_53: 4067353526753426020
+      JTJuanArt2_54: 4133384004376251906
+      JTJuanArt2_55: -3008862154143144852
+      JTJuanArt2_56: 6803847768400220932
+      JTJuanArt2_57: 2673649587086595769
+      JTJuanArt2_58: 3989397138741644261
+      JTJuanArt2_59: -2102627513778392418
+      JTJuanArt2_6: -1936280095819406076
+      JTJuanArt2_60: 8049765802062169212
+      JTJuanArt2_61: -7605352713525159328
+      JTJuanArt2_62: 5556567237273660976
+      JTJuanArt2_63: 603142502871545605
+      JTJuanArt2_64: -35368756681621426
+      JTJuanArt2_65: -6748173005231617274
+      JTJuanArt2_66: 6810776108769119491
+      JTJuanArt2_67: -613511384179595104
+      JTJuanArt2_68: -723546664220088327
+      JTJuanArt2_69: -1166894645337231546
+      JTJuanArt2_7: 3171251965966068290
+      JTJuanArt2_70: 5007705887348059151
+      JTJuanArt2_71: 4975110063597349453
+      JTJuanArt2_72: 6063898370355451922
+      JTJuanArt2_73: 6625990692150019303
+      JTJuanArt2_74: -8974453139325814648
+      JTJuanArt2_75: -1023777351917911853
+      JTJuanArt2_76: -7191322692036701200
+      JTJuanArt2_77: 6759382505772438245
+      JTJuanArt2_78: 4785063304624758941
+      JTJuanArt2_79: 5502935774261417065
+      JTJuanArt2_8: -7254833045583776095
+      JTJuanArt2_80: -1894815499607564731
+      JTJuanArt2_81: -6043297340667076636
+      JTJuanArt2_82: -6628799633750777489
+      JTJuanArt2_83: -429835862206719874
+      JTJuanArt2_84: -7656019785054421712
+      JTJuanArt2_85: -3281740557461077218
+      JTJuanArt2_86: 4610156358149847872
+      JTJuanArt2_87: -1486235800361870946
+      JTJuanArt2_88: -6998595879039444926
+      JTJuanArt2_89: -7867840523047918903
+      JTJuanArt2_9: 3020199598858446273
+      JTJuanArt2_90: -2417955712989444837
+      JTJuanArt2_91: 3400858481442593394
+      JTJuanArt2_92: -1226605201893871087
+      JTJuanArt2_93: 1611916560886166173
+      JTJuanArt2_94: 5874945653715359008
+      JTJuanArt2_95: 273995154573687431
+      JTJuanArt2_96: -4450941634436418340
+      JTJuanArt2_97: 2810408050683866109
+      JTJuanArt2_98: -7724908953131033490
+      JTJuanArt2_99: 8648779293356797580
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

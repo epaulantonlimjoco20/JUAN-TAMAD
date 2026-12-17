@@ -1,0 +1,7 @@
+{
+  "name": "AntingAnting.PlayTests",
+  "references": [ "AntingAnting.Runtime", "Unity.InputSystem", "UnityEngine.UI" ],
+  "optionalUnityReferences": [ "TestAssemblies" ],
+  "defineConstraints": [ "UNITY_INCLUDE_TESTS" ],
+  "autoReferenced": false
+}

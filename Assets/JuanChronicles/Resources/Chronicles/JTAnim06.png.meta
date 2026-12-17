@@ -1,0 +1,3005 @@
+fileFormatVersion: 2
+guid: 5dbbc92d750e1ba49920a5169040d1ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6907028216295633997
+    second: JTAnim06_0
+  - first:
+      213: -6409204216941870125
+    second: JTAnim06_1
+  - first:
+      213: 384790388648495015
+    second: JTAnim06_2
+  - first:
+      213: 1293812882319423246
+    second: JTAnim06_3
+  - first:
+      213: 3565235210694996705
+    second: JTAnim06_4
+  - first:
+      213: -3912663073776861360
+    second: JTAnim06_5
+  - first:
+      213: 2416655165202998149
+    second: JTAnim06_6
+  - first:
+      213: 279630516666456317
+    second: JTAnim06_7
+  - first:
+      213: 6359269123023141851
+    second: JTAnim06_8
+  - first:
+      213: 6928842024316231184
+    second: JTAnim06_9
+  - first:
+      213: 973564148021012919
+    second: JTAnim06_10
+  - first:
+      213: 5374273959694936688
+    second: JTAnim06_11
+  - first:
+      213: -1175827435161335632
+    second: JTAnim06_12
+  - first:
+      213: -7809140357529775992
+    second: JTAnim06_13
+  - first:
+      213: 1904392144809350842
+    second: JTAnim06_14
+  - first:
+      213: 6186481829338915298
+    second: JTAnim06_15
+  - first:
+      213: -2940802544754272575
+    second: JTAnim06_16
+  - first:
+      213: -1546302788952455251
+    second: JTAnim06_17
+  - first:
+      213: -9112181893501231277
+    second: JTAnim06_18
+  - first:
+      213: -8272849763184664632
+    second: JTAnim06_19
+  - first:
+      213: -8405090739905502767
+    second: JTAnim06_20
+  - first:
+      213: 1569598097116450852
+    second: JTAnim06_21
+  - first:
+      213: 9177384867739528561
+    second: JTAnim06_22
+  - first:
+      213: -6988593337342868956
+    second: JTAnim06_23
+  - first:
+      213: -8379699923700309511
+    second: JTAnim06_24
+  - first:
+      213: -3237492769483279578
+    second: JTAnim06_25
+  - first:
+      213: -7738828575254481916
+    second: JTAnim06_26
+  - first:
+      213: -7268700893933540198
+    second: JTAnim06_27
+  - first:
+      213: -724039118365846557
+    second: JTAnim06_28
+  - first:
+      213: -2771991767706669033
+    second: JTAnim06_29
+  - first:
+      213: -499941355103393719
+    second: JTAnim06_30
+  - first:
+      213: -2240685549117672397
+    second: JTAnim06_31
+  - first:
+      213: 3174640970023250268
+    second: JTAnim06_32
+  - first:
+      213: -6387928144722856642
+    second: JTAnim06_33
+  - first:
+      213: -3154731632631655268
+    second: JTAnim06_34
+  - first:
+      213: 3144095348300431903
+    second: JTAnim06_35
+  - first:
+      213: 1300183320266804470
+    second: JTAnim06_36
+  - first:
+      213: -8502135721128105679
+    second: JTAnim06_37
+  - first:
+      213: -5405265730047008639
+    second: JTAnim06_38
+  - first:
+      213: -6445274400669663195
+    second: JTAnim06_39
+  - first:
+      213: 3590033266778023876
+    second: JTAnim06_40
+  - first:
+      213: 7774888550319108254
+    second: JTAnim06_41
+  - first:
+      213: 3071111404119790091
+    second: JTAnim06_42
+  - first:
+      213: -2125790609651072332
+    second: JTAnim06_43
+  - first:
+      213: 7543945072018173194
+    second: JTAnim06_44
+  - first:
+      213: -1158733014093686930
+    second: JTAnim06_45
+  - first:
+      213: -5395985709920914979
+    second: JTAnim06_46
+  - first:
+      213: -5754129240472165969
+    second: JTAnim06_47
+  - first:
+      213: 6588346535268376166
+    second: JTAnim06_48
+  - first:
+      213: 6570550776362848860
+    second: JTAnim06_49
+  - first:
+      213: -2520994487967658183
+    second: JTAnim06_50
+  - first:
+      213: -4122167411182256416
+    second: JTAnim06_51
+  - first:
+      213: 2022819320719834442
+    second: JTAnim06_52
+  - first:
+      213: -7718472326014980245
+    second: JTAnim06_53
+  - first:
+      213: 8938102102745856037
+    second: JTAnim06_54
+  - first:
+      213: -7290644230495936100
+    second: JTAnim06_55
+  - first:
+      213: -5580368257414917503
+    second: JTAnim06_56
+  - first:
+      213: 4740798172532635587
+    second: JTAnim06_57
+  - first:
+      213: 7835010399958452883
+    second: JTAnim06_58
+  - first:
+      213: -2740707730907602484
+    second: JTAnim06_59
+  - first:
+      213: -5776422706843337289
+    second: JTAnim06_60
+  - first:
+      213: 5348887580235530830
+    second: JTAnim06_61
+  - first:
+      213: -2077262550048748376
+    second: JTAnim06_62
+  - first:
+      213: 8088938343165614895
+    second: JTAnim06_63
+  - first:
+      213: -631620986824950580
+    second: JTAnim06_64
+  - first:
+      213: -4548313978223521155
+    second: JTAnim06_65
+  - first:
+      213: 6399907581245994038
+    second: JTAnim06_66
+  - first:
+      213: 2606657754160068005
+    second: JTAnim06_67
+  - first:
+      213: -1026776550165543583
+    second: JTAnim06_68
+  - first:
+      213: 5723559568797481612
+    second: JTAnim06_69
+  - first:
+      213: -3122464816522769560
+    second: JTAnim06_70
+  - first:
+      213: -8446610693615707038
+    second: JTAnim06_71
+  - first:
+      213: 7285393511465101102
+    second: JTAnim06_72
+  - first:
+      213: 7007767715138222258
+    second: JTAnim06_73
+  - first:
+      213: -7113476424809460208
+    second: JTAnim06_74
+  - first:
+      213: 2473076955329861455
+    second: JTAnim06_75
+  - first:
+      213: 3335626355896470735
+    second: JTAnim06_76
+  - first:
+      213: 6474207876552981106
+    second: JTAnim06_77
+  - first:
+      213: -1308269621902043022
+    second: JTAnim06_78
+  - first:
+      213: -8074654053673485026
+    second: JTAnim06_79
+  - first:
+      213: 8940896325554052011
+    second: JTAnim06_80
+  - first:
+      213: 8636999148903672848
+    second: JTAnim06_81
+  - first:
+      213: -1092015012475120978
+    second: JTAnim06_82
+  - first:
+      213: -3432666233794039313
+    second: JTAnim06_83
+  - first:
+      213: 6398963392745469098
+    second: JTAnim06_84
+  - first:
+      213: 5629642775391051515
+    second: JTAnim06_85
+  - first:
+      213: 4174769692587264028
+    second: JTAnim06_86
+  - first:
+      213: -6940955312020786929
+    second: JTAnim06_87
+  - first:
+      213: -5747025605894970009
+    second: JTAnim06_88
+  - first:
+      213: 163128050933108295
+    second: JTAnim06_89
+  - first:
+      213: -7611837022419588341
+    second: JTAnim06_90
+  - first:
+      213: 2593102098918826725
+    second: JTAnim06_91
+  - first:
+      213: -4122500943240801495
+    second: JTAnim06_92
+  - first:
+      213: 3527258344424886434
+    second: JTAnim06_93
+  - first:
+      213: -4289555587784656416
+    second: JTAnim06_94
+  - first:
+      213: 2525859164885407769
+    second: JTAnim06_95
+  - first:
+      213: 2410063477667298475
+    second: JTAnim06_96
+  - first:
+      213: 5691013529924824719
+    second: JTAnim06_97
+  - first:
+      213: -2374971342683875066
+    second: JTAnim06_98
+  - first:
+      213: -2040333692142254059
+    second: JTAnim06_99
+  - first:
+      213: 229729709017305264
+    second: JTAnim06_100
+  - first:
+      213: 4812446436951827268
+    second: JTAnim06_101
+  - first:
+      213: -8911286268092314221
+    second: JTAnim06_102
+  - first:
+      213: 372231586823711840
+    second: JTAnim06_103
+  - first:
+      213: -4248369863074476752
+    second: JTAnim06_104
+  - first:
+      213: -7368818606930324627
+    second: JTAnim06_105
+  - first:
+      213: 3349061908862178984
+    second: JTAnim06_106
+  - first:
+      213: 8311990007999176630
+    second: JTAnim06_107
+  - first:
+      213: 391752289641420343
+    second: JTAnim06_108
+  - first:
+      213: -80569912719163514
+    second: JTAnim06_109
+  - first:
+      213: 7528974689635833547
+    second: JTAnim06_110
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: JTAnim06_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1879
+        width: 200
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb491aae6e4520a0800000000000000
+      internalID: -6907028216295633997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_1
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1879
+        width: 148
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d38e3cd8beed07a0800000000000000
+      internalID: -6409204216941870125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_2
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 1879
+        width: 146
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7c06cd1dc075500800000000000000
+      internalID: 384790388648495015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_3
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 1879
+        width: 133
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07397826fb84f110800000000000000
+      internalID: 1293812882319423246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_4
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 1879
+        width: 138
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2b032e8824a7130800000000000000
+      internalID: 3565235210694996705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_5
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 1879
+        width: 155
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ffdb12aad63b9c0800000000000000
+      internalID: -3912663073776861360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_6
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 1879
+        width: 138
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583a98a911fa98120800000000000000
+      internalID: 2416655165202998149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_7
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 1879
+        width: 186
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8534e297271e300800000000000000
+      internalID: 279630516666456317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_8
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 1879
+        width: 154
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb77e41399a04850800000000000000
+      internalID: 6359269123023141851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_9
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1879
+        width: 155
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01eda2c4c11382060800000000000000
+      internalID: 6928842024316231184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_10
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 1879
+        width: 201
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b929d83f6bc28d00800000000000000
+      internalID: 973564148021012919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_11
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1707
+        width: 236
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07aaf3531b1459a40800000000000000
+      internalID: 5374273959694936688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_12
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 1707
+        width: 128
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8cc027d2f9eafe0800000000000000
+      internalID: -1175827435161335632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_13
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 1707
+        width: 162
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880554c283c50a390800000000000000
+      internalID: -7809140357529775992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_14
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1707
+        width: 128
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6d768d092cd6a10800000000000000
+      internalID: 1904392144809350842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_15
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 1707
+        width: 127
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1a727427ccad550800000000000000
+      internalID: 6186481829338915298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_16
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 1707
+        width: 153
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c65b55aaab2037d0800000000000000
+      internalID: -2940802544754272575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_17
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1707
+        width: 128
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da70b4d5ecd6a8ae0800000000000000
+      internalID: -1546302788952455251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_18
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 1707
+        width: 131
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fdc15a8d60b8180800000000000000
+      internalID: -9112181893501231277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_19
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1707
+        width: 125
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf1439c8fee03d80800000000000000
+      internalID: -8272849763184664632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_20
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 1707
+        width: 120
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1e10f018e1b5b80800000000000000
+      internalID: -8405090739905502767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_21
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 1707
+        width: 134
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42051ca372558c510800000000000000
+      internalID: 1569598097116450852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_22
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 1707
+        width: 131
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17de8a0d9ee9c5f70800000000000000
+      internalID: 9177384867739528561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_23
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 1707
+        width: 139
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42244080367830f90800000000000000
+      internalID: -6988593337342868956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_24
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1535
+        width: 149
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1a973215355bb80800000000000000
+      internalID: -8379699923700309511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_25
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 1535
+        width: 153
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623bd08aa7d1213d0800000000000000
+      internalID: -3237492769483279578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_26
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1536
+        width: 168
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4047052b9682a9490800000000000000
+      internalID: -7738828575254481916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_27
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 1536
+        width: 170
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ce6865c03602b90800000000000000
+      internalID: -7268700893933540198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_28
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1536
+        width: 153
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3115a0242b3f5f0800000000000000
+      internalID: -724039118365846557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_29
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1536
+        width: 157
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71079858c28e789d0800000000000000
+      internalID: -2771991767706669033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_30
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 1536
+        width: 196
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948e8808cf9df09f0800000000000000
+      internalID: -499941355103393719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_31
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 1537
+        width: 148
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3347d7f5d5c77e0e0800000000000000
+      internalID: -2240685549117672397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_32
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 1537
+        width: 139
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5923ab64279e0c20800000000000000
+      internalID: 3174640970023250268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_33
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 1537
+        width: 135
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35f21372358957a0800000000000000
+      internalID: -6387928144722856642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_34
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1537
+        width: 136
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c945d4b6b442834d0800000000000000
+      internalID: -3154731632631655268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_35
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 1537
+        width: 140
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12c767af0212ab20800000000000000
+      internalID: 3144095348300431903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_36
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1366
+        width: 160
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc046357dd2b0210800000000000000
+      internalID: 1300183320266804470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_37
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 1366
+        width: 167
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139effd9b98520a80800000000000000
+      internalID: -8502135721128105679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_38
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1366
+        width: 158
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180a4f3f473acf4b0800000000000000
+      internalID: -5405265730047008639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_39
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1366
+        width: 163
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5208a24c419cd86a0800000000000000
+      internalID: -6445274400669663195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_40
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1366
+        width: 207
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7a32e3c3c52d130800000000000000
+      internalID: 3590033266778023876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_41
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1366
+        width: 149
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90b50281f3f5eb60800000000000000
+      internalID: 7774888550319108254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_42
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1366
+        width: 124
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b021634fc87ce9a20800000000000000
+      internalID: 3071111404119790091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_43
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 1366
+        width: 157
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b203e414bcaf72e0800000000000000
+      internalID: -2125790609651072332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_44
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 1367
+        width: 169
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0da3bec21a71b860800000000000000
+      internalID: 7543945072018173194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_45
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 1367
+        width: 130
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e679d61867a5befe0800000000000000
+      internalID: -1158733014093686930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_46
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 1367
+        width: 173
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd17413069b9d15b0800000000000000
+      internalID: -5395985709920914979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_47
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 1367
+        width: 158
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1e7f541f93520b0800000000000000
+      internalID: -5754129240472165969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_48
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1199
+        width: 183
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ed8db64428e6b50800000000000000
+      internalID: 6588346535268376166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_49
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1291
+        width: 55
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5256cb6e194f2b50800000000000000
+      internalID: 6570550776362848860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_50
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1278
+        width: 80
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f48f7bed0a30dd0800000000000000
+      internalID: -2520994487967658183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_51
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1199
+        width: 125
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee3ac7649e1bc6c0800000000000000
+      internalID: -4122167411182256416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_52
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1199
+        width: 137
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d7d40747f721c10800000000000000
+      internalID: 2022819320719834442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_53
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 1201
+        width: 151
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fa13f405a72e490800000000000000
+      internalID: -7718472326014980245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_54
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 1201
+        width: 139
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528b650a1848a0c70800000000000000
+      internalID: 8938102102745856037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_55
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 1201
+        width: 271
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91e98923bd62da90800000000000000
+      internalID: -7290644230495936100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_56
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 1201
+        width: 160
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1821becc2ac8e82b0800000000000000
+      internalID: -5580368257414917503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_57
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 1201
+        width: 146
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7f0a1f1d2bac140800000000000000
+      internalID: 4740798172532635587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_58
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 1201
+        width: 145
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ac305727c8bbc60800000000000000
+      internalID: 7835010399958452883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_59
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 1202
+        width: 184
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1e512f6dc07f9d0800000000000000
+      internalID: -2740707730907602484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_60
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 1202
+        width: 169
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd3a16272606dfa0800000000000000
+      internalID: -5776422706843337289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_61
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1035
+        width: 107
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4200732ae01b3a40800000000000000
+      internalID: 5348887580235530830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_62
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1035
+        width: 230
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac4f1f67b41c23e0800000000000000
+      internalID: -2077262550048748376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_63
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1037
+        width: 169
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b5c6ae09ea14070800000000000000
+      internalID: 8088938343165614895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_64
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1037
+        width: 187
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccfd971f080c37f0800000000000000
+      internalID: -631620986824950580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_65
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1038
+        width: 165
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d721b09e88421e0c0800000000000000
+      internalID: -4548313978223521155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_66
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 1038
+        width: 131
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6343f77790a01d850800000000000000
+      internalID: 6399907581245994038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_67
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 1038
+        width: 156
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a57abfaa65bc2420800000000000000
+      internalID: 2606657754160068005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_68
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 1038
+        width: 168
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1658eafea2820c1f0800000000000000
+      internalID: -1026776550165543583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_69
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 1040
+        width: 201
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a36f46a1b2e6f40800000000000000
+      internalID: 5723559568797481612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_70
+      rect:
+        serializedVersion: 2
+        x: 1571
+        y: 1040
+        width: 181
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b418bfac6caa4d0800000000000000
+      internalID: -3122464816522769560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_71
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 1040
+        width: 197
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c1503835c97ca80800000000000000
+      internalID: -8446610693615707038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_72
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 877
+        width: 141
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2720db8ccaea1560800000000000000
+      internalID: 7285393511465101102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_73
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 877
+        width: 159
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8b341bb97904160800000000000000
+      internalID: 7007767715138222258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_74
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 879
+        width: 164
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ecd1561ead74d90800000000000000
+      internalID: -7113476424809460208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_75
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 880
+        width: 166
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4714a05362225220800000000000000
+      internalID: 2473076955329861455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_76
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 880
+        width: 115
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccc3ae6f768a4e20800000000000000
+      internalID: 3335626355896470735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_77
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 880
+        width: 109
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27af9fb03c109d950800000000000000
+      internalID: 6474207876552981106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_78
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 881
+        width: 157
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278181cd5b718dde0800000000000000
+      internalID: -1308269621902043022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_79
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 881
+        width: 150
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1dbf966be011ff80800000000000000
+      internalID: -8074654053673485026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_80
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 883
+        width: 134
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab9e3256d1741c70800000000000000
+      internalID: 8940896325554052011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_81
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 883
+        width: 216
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c21c317f8ccd770800000000000000
+      internalID: 8636999148903672848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_82
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 885
+        width: 202
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2d604c12268d0f0800000000000000
+      internalID: -1092015012475120978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_83
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 886
+        width: 140
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe17a365f38bc50d0800000000000000
+      internalID: -3432666233794039313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_84
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 728
+        width: 142
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa472537d4fadc850800000000000000
+      internalID: 6398963392745469098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_85
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 730
+        width: 106
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe178fe642802e40800000000000000
+      internalID: 5629642775391051515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_86
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 730
+        width: 167
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c180bb1aae2cfe930800000000000000
+      internalID: 4174769692587264028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_87
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 732
+        width: 136
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01f3212be5ccaf90800000000000000
+      internalID: -6940955312020786929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_88
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 732
+        width: 141
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7656e8519a67e30b0800000000000000
+      internalID: -5747025605894970009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_89
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 732
+        width: 143
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e05c8191c834200800000000000000
+      internalID: 163128050933108295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_90
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 734
+        width: 222
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b638eae825d5690800000000000000
+      internalID: -7611837022419588341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_91
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 736
+        width: 178
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e26060ce9c8cf320800000000000000
+      internalID: 2593102098918826725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_92
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 736
+        width: 168
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9235bebeb3fe9c6c0800000000000000
+      internalID: -4122500943240801495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_93
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 737
+        width: 136
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a05a7aa6c653f030800000000000000
+      internalID: 3527258344424886434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_94
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 738
+        width: 131
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9bdc18bef6874c0800000000000000
+      internalID: -4289555587784656416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_95
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 740
+        width: 154
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918d8a32787ad0320800000000000000
+      internalID: 2525859164885407769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_96
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 741
+        width: 137
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac7080c6f3427120800000000000000
+      internalID: 2410063477667298475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_97
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 592
+        width: 259
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e6c1737aa8afe40800000000000000
+      internalID: 5691013529924824719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_98
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 595
+        width: 132
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609589f95286a0fd0800000000000000
+      internalID: -2374971342683875066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_99
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 597
+        width: 135
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518899031574fa3e0800000000000000
+      internalID: -2040333692142254059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_100
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 612
+        width: 158
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0945404f9203300800000000000000
+      internalID: 229729709017305264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_101
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 613
+        width: 133
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443ab17798e39c240800000000000000
+      internalID: 4812446436951827268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_102
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 614
+        width: 194
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d8a8a6a50c45480800000000000000
+      internalID: -8911286268092314221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_103
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 641
+        width: 211
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06caec2f7ae6a2500800000000000000
+      internalID: 372231586823711840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_104
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 641
+        width: 211
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d88fc4e12ca05c0800000000000000
+      internalID: -4248369863074476752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_105
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 641
+        width: 211
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6311a7c482bcb990800000000000000
+      internalID: -7368818606930324627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_106
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 641
+        width: 211
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a69580ef024a7e20800000000000000
+      internalID: 3349061908862178984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_107
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 505
+        width: 210
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf136b9fde1a5370800000000000000
+      internalID: 8311990007999176630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_108
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 505
+        width: 210
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736d500c1a8cf6500800000000000000
+      internalID: 391752289641420343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_109
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 505
+        width: 210
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f3acc5712c1eef0800000000000000
+      internalID: -80569912719163514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JTAnim06_110
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 506
+        width: 210
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc696aa079a4c7860800000000000000
+      internalID: 7528974689635833547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      JTAnim06_0: -6907028216295633997
+      JTAnim06_1: -6409204216941870125
+      JTAnim06_10: 973564148021012919
+      JTAnim06_100: 229729709017305264
+      JTAnim06_101: 4812446436951827268
+      JTAnim06_102: -8911286268092314221
+      JTAnim06_103: 372231586823711840
+      JTAnim06_104: -4248369863074476752
+      JTAnim06_105: -7368818606930324627
+      JTAnim06_106: 3349061908862178984
+      JTAnim06_107: 8311990007999176630
+      JTAnim06_108: 391752289641420343
+      JTAnim06_109: -80569912719163514
+      JTAnim06_11: 5374273959694936688
+      JTAnim06_110: 7528974689635833547
+      JTAnim06_12: -1175827435161335632
+      JTAnim06_13: -7809140357529775992
+      JTAnim06_14: 1904392144809350842
+      JTAnim06_15: 6186481829338915298
+      JTAnim06_16: -2940802544754272575
+      JTAnim06_17: -1546302788952455251
+      JTAnim06_18: -9112181893501231277
+      JTAnim06_19: -8272849763184664632
+      JTAnim06_2: 384790388648495015
+      JTAnim06_20: -8405090739905502767
+      JTAnim06_21: 1569598097116450852
+      JTAnim06_22: 9177384867739528561
+      JTAnim06_23: -6988593337342868956
+      JTAnim06_24: -8379699923700309511
+      JTAnim06_25: -3237492769483279578
+      JTAnim06_26: -7738828575254481916
+      JTAnim06_27: -7268700893933540198
+      JTAnim06_28: -724039118365846557
+      JTAnim06_29: -2771991767706669033
+      JTAnim06_3: 1293812882319423246
+      JTAnim06_30: -499941355103393719
+      JTAnim06_31: -2240685549117672397
+      JTAnim06_32: 3174640970023250268
+      JTAnim06_33: -6387928144722856642
+      JTAnim06_34: -3154731632631655268
+      JTAnim06_35: 3144095348300431903
+      JTAnim06_36: 1300183320266804470
+      JTAnim06_37: -8502135721128105679
+      JTAnim06_38: -5405265730047008639
+      JTAnim06_39: -6445274400669663195
+      JTAnim06_4: 3565235210694996705
+      JTAnim06_40: 3590033266778023876
+      JTAnim06_41: 7774888550319108254
+      JTAnim06_42: 3071111404119790091
+      JTAnim06_43: -2125790609651072332
+      JTAnim06_44: 7543945072018173194
+      JTAnim06_45: -1158733014093686930
+      JTAnim06_46: -5395985709920914979
+      JTAnim06_47: -5754129240472165969
+      JTAnim06_48: 6588346535268376166
+      JTAnim06_49: 6570550776362848860
+      JTAnim06_5: -3912663073776861360
+      JTAnim06_50: -2520994487967658183
+      JTAnim06_51: -4122167411182256416
+      JTAnim06_52: 2022819320719834442
+      JTAnim06_53: -7718472326014980245
+      JTAnim06_54: 8938102102745856037
+      JTAnim06_55: -7290644230495936100
+      JTAnim06_56: -5580368257414917503
+      JTAnim06_57: 4740798172532635587
+      JTAnim06_58: 7835010399958452883
+      JTAnim06_59: -2740707730907602484
+      JTAnim06_6: 2416655165202998149
+      JTAnim06_60: -5776422706843337289
+      JTAnim06_61: 5348887580235530830
+      JTAnim06_62: -2077262550048748376
+      JTAnim06_63: 8088938343165614895
+      JTAnim06_64: -631620986824950580
+      JTAnim06_65: -4548313978223521155
+      JTAnim06_66: 6399907581245994038
+      JTAnim06_67: 2606657754160068005
+      JTAnim06_68: -1026776550165543583
+      JTAnim06_69: 5723559568797481612
+      JTAnim06_7: 279630516666456317
+      JTAnim06_70: -3122464816522769560
+      JTAnim06_71: -8446610693615707038
+      JTAnim06_72: 7285393511465101102
+      JTAnim06_73: 7007767715138222258
+      JTAnim06_74: -7113476424809460208
+      JTAnim06_75: 2473076955329861455
+      JTAnim06_76: 3335626355896470735
+      JTAnim06_77: 6474207876552981106
+      JTAnim06_78: -1308269621902043022
+      JTAnim06_79: -8074654053673485026
+      JTAnim06_8: 6359269123023141851
+      JTAnim06_80: 8940896325554052011
+      JTAnim06_81: 8636999148903672848
+      JTAnim06_82: -1092015012475120978
+      JTAnim06_83: -3432666233794039313
+      JTAnim06_84: 6398963392745469098
+      JTAnim06_85: 5629642775391051515
+      JTAnim06_86: 4174769692587264028
+      JTAnim06_87: -6940955312020786929
+      JTAnim06_88: -5747025605894970009
+      JTAnim06_89: 163128050933108295
+      JTAnim06_9: 6928842024316231184
+      JTAnim06_90: -7611837022419588341
+      JTAnim06_91: 2593102098918826725
+      JTAnim06_92: -4122500943240801495
+      JTAnim06_93: 3527258344424886434
+      JTAnim06_94: -4289555587784656416
+      JTAnim06_95: 2525859164885407769
+      JTAnim06_96: 2410063477667298475
+      JTAnim06_97: 5691013529924824719
+      JTAnim06_98: -2374971342683875066
+      JTAnim06_99: -2040333692142254059
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

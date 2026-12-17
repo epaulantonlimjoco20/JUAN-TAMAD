@@ -1,0 +1,254 @@
+{
+  "exchanges": [
+    {
+      "id": "bayan-road",
+      "lines": [
+        {
+          "speaker": "Juan",
+          "text": "Why does the road have so many rocks? Somebody should clean this.",
+          "paragraph": 389
+        }
+      ]
+    },
+    {
+      "id": "bayan-shot",
+      "lines": [
+        {
+          "speaker": "Juan",
+          "text": "...Did I just do that?",
+          "paragraph": 399
+        },
+        {
+          "speaker": "Juan",
+          "text": "Well, that's convenient.",
+          "paragraph": 402
+        }
+      ]
+    },
+    {
+      "id": "bayan-shield",
+      "lines": [
+        {
+          "speaker": "Juan",
+          "text": "So I can protect myself without moving?",
+          "paragraph": 414
+        },
+        {
+          "speaker": "Narrator",
+          "text": "That is not quite—",
+          "paragraph": 416
+        },
+        {
+          "speaker": "Juan",
+          "text": "Good enough.",
+          "paragraph": 418
+        }
+      ]
+    },
+    {
+      "id": "forest-road",
+      "lines": [
+        {
+          "speaker": "Juan",
+          "text": "Why couldn't they kidnap someone who lives closer?",
+          "paragraph": 513
+        },
+        {
+          "speaker": "Voice",
+          "text": "Turn back, mortal.",
+          "paragraph": 517
+        },
+        {
+          "speaker": "Juan",
+          "text": "Gladly. Show me the way out.",
+          "paragraph": 519
+        }
+      ]
+    },
+    {
+      "id": "river-road",
+      "lines": [
+        {
+          "speaker": "Juan",
+          "text": "Seriously? A river? Can't these monsters kidnap people somewhere accessible?",
+          "paragraph": 634
+        }
+      ]
+    },
+    {
+      "id": "bayan-intro",
+      "lines": [
+        {
+          "speaker": "Tikbalang",
+          "text": "THE MEDALLION... GIVE IT TO ME!",
+          "paragraph": 445
+        },
+        {
+          "speaker": "Juan",
+          "text": "Can you ask nicely?",
+          "paragraph": 447
+        }
+      ]
+    },
+    {
+      "id": "bayan-challenge",
+      "lines": [
+        {
+          "speaker": "Tikbalang",
+          "text": "THE MEDALLION BELONGS TO THE MASTER!",
+          "paragraph": 467
+        },
+        {
+          "speaker": "Juan",
+          "text": "Then tell your master to come get it!",
+          "paragraph": 469
+        },
+        {
+          "speaker": "Tikbalang",
+          "text": "YOU DO NOT UNDERSTAND WHAT YOU HOLD!",
+          "paragraph": 471
+        },
+        {
+          "speaker": "Juan",
+          "text": "Neither do you, apparently!",
+          "paragraph": 473
+        }
+      ]
+    },
+    {
+      "id": "forest-intro",
+      "lines": [
+        {
+          "speaker": "Kapre",
+          "text": "You're the one carrying the Anting-Anting?",
+          "paragraph": 572
+        },
+        {
+          "speaker": "Juan",
+          "text": "Depends. Are you going to take it?",
+          "paragraph": 574
+        },
+        {
+          "speaker": "Kapre",
+          "text": "I am going to take more than that.",
+          "paragraph": 576
+        },
+        {
+          "speaker": "Juan",
+          "text": "Oh, come on. You're huge. That's unfair.",
+          "paragraph": 580
+        }
+      ]
+    },
+    {
+      "id": "forest-challenge",
+      "lines": [
+        {
+          "speaker": "Kapre",
+          "text": "THE MASTER HAS WAITED LONG ENOUGH!",
+          "paragraph": 599
+        },
+        {
+          "speaker": "Juan",
+          "text": "Which master? Why does everybody keep talking about a master?!",
+          "paragraph": 601
+        },
+        {
+          "speaker": "Kapre",
+          "text": "THE ONE WHO GAVE YOU THE MEDALLION!",
+          "paragraph": 603
+        },
+        {
+          "speaker": "Juan",
+          "text": "...The old man?",
+          "paragraph": 605
+        },
+        {
+          "speaker": "Kapre",
+          "text": "YOU STILL THINK HE HELPED YOU?",
+          "paragraph": 608
+        }
+      ]
+    },
+    {
+      "id": "river-intro",
+      "lines": [
+        {
+          "speaker": "Bakunawa",
+          "text": "THE MOON... THE MEDALLION... ALL WILL BE CONSUMED!",
+          "paragraph": 690
+        },
+        {
+          "speaker": "Juan",
+          "text": "Can you consume something smaller? Like a rock?",
+          "paragraph": 692
+        }
+      ]
+    },
+    {
+      "id": "river-challenge",
+      "lines": [
+        {
+          "speaker": "Bakunawa",
+          "text": "THE MASTER HAS PROMISED ME THE MOON!",
+          "paragraph": 714
+        },
+        {
+          "speaker": "Juan",
+          "text": "Why does this master have so many promises?!",
+          "paragraph": 716
+        },
+        {
+          "speaker": "Bakunawa",
+          "text": "HE WILL UNLEASH THE WORLD!",
+          "paragraph": 718
+        },
+        {
+          "speaker": "Juan",
+          "text": "That sounds like a problem for somebody else!",
+          "paragraph": 720
+        },
+        {
+          "speaker": "Bakunawa",
+          "text": "YOU ARE THAT SOMEBODY!",
+          "paragraph": 722
+        }
+      ]
+    },
+    {
+      "id": "mountain-challenge",
+      "lines": [
+        {
+          "speaker": "Mangkukulam",
+          "text": "YOU WERE CHOSEN BECAUSE YOU WERE WEAK!",
+          "paragraph": 917
+        },
+        {
+          "speaker": "Juan",
+          "text": "Well, I'm still standing!",
+          "paragraph": 919
+        },
+        {
+          "speaker": "Mangkukulam",
+          "text": "YOU WERE LAZY! SELFISH! CARELESS!",
+          "paragraph": 921
+        },
+        {
+          "speaker": "Juan",
+          "text": "Yeah! And you talk too much!",
+          "paragraph": 923
+        },
+        {
+          "speaker": "Mangkukulam",
+          "text": "YOU COULD HAVE BEEN NOTHING!",
+          "paragraph": 925
+        },
+        {
+          "speaker": "Juan",
+          "text": "Maybe! But I'm not nothing anymore!",
+          "paragraph": 927
+        }
+      ]
+    }
+  ]
+}
