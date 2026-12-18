@@ -58,9 +58,14 @@ namespace AntingAnting
             if(locked)
             {
                 if(Time.unscaledTime<releaseAfter)return;
-                var ts=Touchscreen.current;
-                if(ts!=null) foreach(var t in ts.touches) if(t.press.isPressed)return;
-                if(Mouse.current!=null && Mouse.current.leftButton.isPressed)return;
+                // Comic and menu transitions require a release. A held finger from
+                // an old view must not lock out new gameplay fingers indefinitely.
+                if(Context is Context.Menu or Context.Comic)
+                {
+                    var ts=Touchscreen.current;
+                    if(ts!=null) foreach(var t in ts.touches) if(t.press.isPressed)return;
+                    if(Mouse.current!=null && Mouse.current.leftButton.isPressed)return;
+                }
                 if((fire?.IsPressed()??false)||(jump?.IsPressed()??false)||(interact?.IsPressed()??false)||
                    (back?.IsPressed()??false)||(dodge?.IsPressed()??false)||(special?.IsPressed()??false))return;
                 locked=false;
@@ -107,12 +112,13 @@ namespace AntingAnting
         }
         public void Clear(float releaseDelay=0)
         {
-            pulses.Clear();touch.Clear();stick=Vector2.zero;heldFire=shootEdge=false;
+            pulses.Clear();touch.Clear();stick=lastAim=queuedAim=Vector2.zero;heldFire=shootEdge=false;
             releaseAfter=Time.unscaledTime+releaseDelay;
             locked=true;
         }
         public bool Down(string name,int pointer)
         {
+            if(locked && (Context is Context.Stage or Context.Map))Sample();
             if(locked || !touch.Down(name,pointer))return false;
             if(name=="Attack"){shootDownAt=Time.unscaledTime;heldFire=false;}
             return true;
@@ -135,7 +141,7 @@ namespace AntingAnting
             if(name=="Move")stick=Vector2.zero;
             if(name=="Attack")
             {
-                if(canceled)shootEdge=false;
+                if(canceled){shootEdge=false;lastAim=queuedAim=Vector2.zero;}
                 else if(!heldFire)QueueShot();
                 heldFire=false;
             }

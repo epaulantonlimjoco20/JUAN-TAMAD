@@ -2,15 +2,28 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.UI;
+using UnityEngine.InputSystem.Controls;
 
 namespace AntingAnting
 {
     public sealed class FingerControl : MonoBehaviour,IPointerDownHandler,IDragHandler,IPointerUpHandler,ICancelHandler,ICanvasRaycastFilter,IInitializePotentialDragHandler
     {
         public ChronicleInput input; public string action; public UnityEngine.UI.Image face;
-        public RectTransform knob; int owner=int.MinValue; Vector2 origin; Color idle;
+        public RectTransform knob,hit;
+        int owner=int.MinValue;
+        Vector2 origin;
+        Color idle;
+        TouchControl contact;
+        int touchId;
+        // If Android cancels a gesture or a touchscreen disappears without an
+        // EventSystem pointer-up, release just that contact after UI dispatch.
+        void LateUpdate()
+        {
+            if(contact!=null && (!contact.device.added || contact.touchId.ReadValue()!=touchId ||
+                                 !contact.press.isPressed))Release(true);
+        }
         public void OnInitializePotentialDrag(PointerEventData e) => e.useDragThreshold=false;
-        public bool IsRaycastLocationValid(Vector2 point,Camera camera) => Contains((RectTransform)transform,point,camera);
+        public bool IsRaycastLocationValid(Vector2 point,Camera camera) => Contains(hit ? hit : (RectTransform)transform,point,camera);
         public static bool Contains(RectTransform rect,Vector2 point,Camera camera)
         {
             return RectTransformUtility.ScreenPointToLocalPointInRectangle(rect,point,camera,out var local)
@@ -21,18 +34,27 @@ namespace AntingAnting
         void OnApplicationPause(bool paused){if(paused)Release(true);}
         public void OnPointerDown(PointerEventData e)
         {
-            if(owner!=int.MinValue || !input.Down(action,e.pointerId))return;
+            if(e.button!=PointerEventData.InputButton.Left || owner!=int.MinValue ||
+               !RectTransformUtility.ScreenPointToLocalPointInRectangle((RectTransform)transform,e.position,e.pressEventCamera,out origin) ||
+               !input.Down(action,e.pointerId))return;
             owner=e.pointerId;idle=face.color;
-            RectTransformUtility.ScreenPointToLocalPointInRectangle((RectTransform)transform,e.position,e.pressEventCamera,out origin);
+            if(e is ExtendedPointerEventData finger && finger.device is Touchscreen screen)
+            {
+                touchId=finger.touchId;
+                foreach(var touch in screen.touches)
+                    if(touch.touchId.ReadValue()==touchId && touch.press.isPressed){contact=touch;break;}
+            }
             if(action=="Move")origin=Vector2.zero;
             face.color=idle*new Color(.88f,.72f,.52f,1);OnDrag(e);
         }
         public void OnDrag(PointerEventData e)
         {
-            if(owner!=e.pointerId)return;
+            if(owner!=e.pointerId || !knob)return;
             var rect=(RectTransform)transform;
-            RectTransformUtility.ScreenPointToLocalPointInRectangle(rect,e.position,e.pressEventCamera,out var p);
-            var v=(p-origin)/(rect.rect.width*.5f);input.Drag(action,owner,v);
+            if(!RectTransformUtility.ScreenPointToLocalPointInRectangle(rect,e.position,e.pressEventCamera,out var p))return;
+            // Keep the original travel distance after enlarging the stick artwork.
+            var v=(p-origin)/(rect.rect.width*.5f/ControlPlacement.Enlargement(action));
+            input.Drag(action,owner,v);
             if(knob)knob.anchoredPosition=Vector2.ClampMagnitude(v,1)*rect.rect.width*.24f;
         }
         public void OnPointerUp(PointerEventData e)
@@ -56,7 +78,11 @@ namespace AntingAnting
         void Release(bool canceled)
         {
             if(owner==int.MinValue)return;
-            input?.Up(action,owner,canceled);owner=int.MinValue;if(face)face.color=idle;if(knob)knob.anchoredPosition=Vector2.zero;
+            input?.Up(action,owner,canceled);
+            owner=int.MinValue;
+            contact=null;
+            if(face)face.color=idle;
+            if(knob)knob.anchoredPosition=Vector2.zero;
         }
     }
 }

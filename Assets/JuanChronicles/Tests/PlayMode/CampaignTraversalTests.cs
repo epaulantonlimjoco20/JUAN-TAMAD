@@ -53,7 +53,7 @@ public partial class CampaignPlayTests
             Game.Input.Context==Context.Comic && Game.Input.Ready,"Tikbalang speaks at the kubo");
         var game=Game;
         var lines=Illustrations.Dialogue.exchanges.Single(e=>e.id==exchange).lines;
-        string Visible(string name)=>game.UI.Body.Find("Encounter dialogue/"+name).GetComponent<Text>().text;
+        string Visible(string name)=>game.UI.Body.Find("Landscape layout/Encounter dialogue/"+name).GetComponent<Text>().text;
         Assert.That(Visible("Speaker"),Is.EqualTo(lines[0].speaker));
         Assert.That(Visible("Speech"),Is.EqualTo(lines[0].text));
         var first=Button("Next");
@@ -101,28 +101,28 @@ public partial class CampaignPlayTests
         yield return MapWalk();
         var hero=GameObject.Find("Juan on the island").transform;
         var scene=Object.FindAnyObjectByType<ChronicleScene>();
-        var keyArt=scene.GetComponentsInChildren<SpriteRenderer>().Single(r=>r.name=="Keys/"+stage);
-        if(!site.Equals("mountain-1"))Assert.That(keyArt.enabled,Is.False,"A distant key stays hidden");
+        Assert.That(scene.GetComponentsInChildren<SpriteRenderer>(true).Any(r=>r.name.StartsWith("Keys/")),Is.False);
+        Game.Collection();
+        Assert.That(Game.UI.Body.GetComponentsInChildren<Text>().Any(t=>t.name=="Clue" ||
+            Campaign.Names.Contains(t.text)),Is.False);
+        Button("Close keys").onClick.Invoke();
+        yield return MapWalk();
         // Approach the region normally, then take the optional painted lane.
         if(stage=="forest" || stage=="river" || stage=="mountain" && !site.EndsWith("-1"))
             foreach(var point in route)yield return WalkIsland(hero,point);
         Assert.That(Game.Save.keys,Does.Not.Contain(stage),"The main route leaves the key optional");
         var detour=stage=="bayan"?BayanShorePath:
-            stage=="forest"?MapPoints(441,416,437,426,427,439):
+            stage=="forest"?MapPoints(441,416,437,426,427,439,437,426,450,433):
             stage=="river"?MapPoints(612,112,602,106,602,98,614,98,621,105):
-            site.EndsWith("-1")?MapPoints(830,364,830,357):MapPoints(982,167,971,174,961,183,954,190);
-        bool captured=false;
+            site.EndsWith("-1")?MapPoints(830,364,830,357,831,350):MapPoints(982,167,971,174,961,183,954,190,946,183);
         foreach(var point in detour)
         {
-            var screen=scene.view.WorldToViewportPoint(keyArt.transform.position);
-            if(!captured && keyArt.enabled && site.EndsWith("-2") && screen.x>.12f && screen.x<.85f && screen.y>.18f && screen.y<.78f)
-            {
-                yield return IslandFrame(Campaign.Names[Campaign.Index(stage)]+" overworld key");captured=true;
-            }
+            Assert.That(MapObjective().text.ToLowerInvariant(),Does.Not.Contain("key"));
             yield return WalkIsland(hero,point);
             if(Game.Save.keys.Contains(stage))break;
         }
         Assert.That(Game.Save.keys,Does.Contain(stage),site+" reachable by walking");
+        Assert.That(Game.UI.Body.Find("Notice panel/Notice").GetComponent<Text>().text,Is.EqualTo("Key Obtained!"));
         var saved=new CampaignStore(directory).Load();
         Assert.That(saved.keys.Count(k=>k==stage),Is.EqualTo(1));
         Assert.That(saved.Site(stage),Is.EqualTo(site));

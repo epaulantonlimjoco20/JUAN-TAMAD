@@ -34,7 +34,8 @@ namespace AntingAnting
         {
             var ui = game.UI;
             ui.Reset();
-            ChronicleUI.Background(ui.Body, new Color32(17, 15, 22, 255));
+            ChronicleUI.Background(ui.Full, new Color32(17, 15, 22, 255));
+            ui.Backdrop("Design/credits_frame").color = new Color(1, 1, 1, .42f);
             viewport = ChronicleUI.Rect(ui.Body, "Comic frame", Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
             ChronicleUI.Background(viewport, Color.clear, true);
             image = ui.Picture(ChronicleUI.At(viewport, "Illustration", Center, 0, 0, 0, 0), (Texture2D)null);

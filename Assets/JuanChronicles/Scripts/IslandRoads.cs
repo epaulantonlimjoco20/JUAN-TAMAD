@@ -38,24 +38,18 @@ namespace AntingAnting
                 P(183,548,4),P(207,551,4),P(233,551,3),P(248,550,2),P(262,552,3),
                 P(280,552,3),P(290,551,3),P(303,550,3),P(316,549,2)),
             new Road(2,false,P(445,408,3),P(441,416,5),P(437,426,5),P(427,439,4)),
+            new Road(2,false,P(437,426,5),P(450,433,4)),
             new Road(3,false,P(613,123,6),P(612,112,5),P(602,106,4),P(602,98,3),P(614,98,4),P(621,105,3)),
-            new Road(4,true,P(993,172,6),P(982,167,4),P(971,174,4),P(961,183,4),P(954,190,4)),
-            new Road(4,true,P(836,367,5),P(830,364,3),P(830,357,3))
+            new Road(4,true,P(993,172,6),P(982,167,4),P(971,174,4),P(961,183,4),P(954,190,4),P(946,183,4)),
+            new Road(4,true,P(836,367,5),P(830,364,3),P(830,357,3),P(831,350,3))
         };
         // Keep the three seeded site choices per region for existing campaign files.
         static readonly Vector2[,] sites = {
-            {P(207,551,0),P(58,413,0),P(91,254,0)},
-            {P(178,196,0),P(281,290,0),P(386,395,0)},
-            {P(539,385,0),P(632,305,0),P(516,149,0)},
-            {P(912,368,0),P(889,289,0),P(971,219,0)}
+            {P(183,548,0),P(248,550,0),P(316,549,0)},
+            {P(437,426,0),P(427,439,0),P(450,433,0)},
+            {P(602,106,0),P(602,98,0),P(621,105,0)},
+            {P(831,350,0),P(954,190,0),P(946,183,0)}
         };
-        static readonly string[,] hints={
-            {"Below the village roofs","West of the stilt house","Bend below the fruit tree"},
-            {"East of the fruit tree","Beyond the boulders","By the forest arch"},
-            {"East of the forest gate","Far eastern forest bend","West of the river dock"},
-            {"East of the island pier","Inside the lava hairpin","Above the volcanic rocks"}
-        };
-        public static string Hint(int region,string site)=>hints[region,site[site.Length-1]-'1'];
 
         static Vector3 P(float x,float y,float radius) => new Vector3((x-600)*.02f,(300-y)*.02f,radius*.02f);
         public static Vector2 KeyPosition(int region,string site)

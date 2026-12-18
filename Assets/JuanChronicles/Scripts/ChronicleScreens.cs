@@ -10,6 +10,7 @@ namespace AntingAnting
         static readonly Vector2 Center = Vector2.one * .5f;
         string selectedControl = "Move";
         ControlPlacement draftPlacement;
+        bool editingMap;
 
         void Back()
         {
@@ -38,10 +39,8 @@ namespace AntingAnting
         RectTransform Porch()
         {
             UI.Reset();
-            ChronicleUI.Background(UI.Body, ChronicleUI.Ink);
-            var page = UI.Page();
-            UI.Picture(ChronicleUI.Rect(page, "Porch illustration", Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero), "Design/porch");
-            return page;
+            UI.Backdrop("Design/porch");
+            return UI.Page();
         }
 
         void MainMenu()
@@ -166,14 +165,9 @@ namespace AntingAnting
             UI.Button(card, action, 124, -89, 225, 56, accept, true);
         }
 
-        void ModalBackdrop(bool fillMenuBackground = false)
+        void ModalBackdrop()
         {
             if (stage != null || map != null) UI.Reset();
-            else if (fillMenuBackground)
-            {
-                UI.Reset();
-                UI.Backdrop("Design/porch");
-            }
             else Porch();
         }
 
@@ -239,8 +233,7 @@ namespace AntingAnting
             int stageIndex = Campaign.Index(loadoutStage);
             var card = UI.Card(Campaign.Names[stageIndex], 963, 548);
             var strip = UI.Picture(ChronicleUI.At(card, "Stage art", Center, 0, 128, 868, 96), "Postcards/" + loadoutStage);
-            float fraction = Mathf.Min(1, (float)strip.texture.width / strip.texture.height * 96 / 868);
-            strip.uvRect = new Rect(0, (1 - fraction) * .5f, 1, fraction);
+            FitPicture(strip, strip.rectTransform);
             UI.Heading(card, "Equip one special", 22, 0, 59, 860, 36);
             for (int i = 0; i < Campaign.Abilities.Length; i++)
             {
@@ -301,23 +294,13 @@ namespace AntingAnting
         {
             if (Modal || loading || Save == null || map == null) return;
             Freeze("keys");
-            var card = UI.Card("Keys", 535, 484);
-            UI.IconButton(card, "Close keys", "close", Vector2.one, -38, -39, 47, Resume);
+            var card = UI.Card("Keys", 535, 325);
+            UI.IconButton(card, "Close keys", "close", Vector2.one, -44, -44, 58, Resume);
             for (int i = 0; i < Campaign.Stages.Length; i++)
-            {
-                bool found = Save.keys.Contains(Campaign.Stages[i]);
-                var row = ChronicleUI.At(card, Campaign.Names[i], Center, 0, 122 - i * 53, 462, 45);
-                ChronicleUI.Skin(row, "plum_nameplate_blank");
-                bool hint=!found && Save.unlockedStages.Contains(Campaign.Stages[i]);
-                UI.Label(ChronicleUI.At(row, "Stage", Center, -61, hint?9:0, 283, hint?23:37),
-                    Campaign.Names[i], hint?17:20, ChronicleUI.Paper, TextAnchor.MiddleLeft, true);
-                if(hint)UI.Label(ChronicleUI.At(row,"Clue",Center,-61,-10,283,20),
-                    IslandRoads.Hint(i,Save.Site(Campaign.Stages[i])),15,ChronicleUI.Gold,TextAnchor.MiddleLeft);
-                ChronicleUI.Skin(ChronicleUI.At(row, "State icon", Center, 94, 0, 22, 18), found ? "key" : "lock");
-                UI.Line(row, found ? "Found" : "Not found", 15, 157, 0, 92, 31, ChronicleUI.Paper);
-            }
-            UI.Heading(card, $"{Save.keys.Count}/4 collected", 22, 0, -87, 440, 42);
-            UI.Button(card, "Back", 0, -166, 249, 56, Resume);
+                ChronicleUI.Skin(ChronicleUI.At(card, "Collection", Center, (i-1.5f)*88, 37, 60, 48),
+                    i < Save.keys.Count ? "key" : "lock");
+            UI.Heading(card, $"{Save.keys.Count}/4 collected", 26, 0, -19, 440, 42);
+            UI.Button(card, "Back", 0, -91, 249, 56, Resume);
         }
 
         void Results()
@@ -328,9 +311,13 @@ namespace AntingAnting
             Input.Set(Context.Menu);
             UI.Reset();
             bool good = (resultStory ?? Save.endings[Save.endings.Count - 1]) == "good";
-            ChronicleUI.Background(UI.Body, good ? new Color32(37, 55, 59, 255) : new Color32(47, 27, 50, 255));
+            ChronicleUI.Background(UI.Full, good ? new Color32(37, 55, 59, 255) : new Color32(47, 27, 50, 255));
             var page = UI.Page();
-            UI.Picture(ChronicleUI.At(page, "Ending illustration", Center, -309, 0, 662, 720), good ? "Design/good_ending" : "Design/bad_ending");
+            UI.Backdrop("Design/credits_frame").color = new Color(1, 1, 1, .42f);
+            var ending = UI.Picture(ChronicleUI.At(page, "Ending illustration", Center, -309, 0, 662, 720),
+                good ? "Design/good_ending" : "Design/bad_ending");
+            var pixels = new Vector2(ending.texture.width, ending.texture.height);
+            ending.rectTransform.sizeDelta = pixels * Mathf.Min(662 / pixels.x, 720 / pixels.y);
             var title = ChronicleUI.At(page, "Ending title", Center, 319, 216, 553, 98);
             ChronicleUI.Skin(title, "plum_nameplate_blank");
             UI.Heading(title, good ? "Juan Tanggol" : "Juan Tamad", 48, 0, 0, 480, 71);
@@ -345,9 +332,9 @@ namespace AntingAnting
             panel = "credits";
             Modal = true;
             UI.Reset();
-            ChronicleUI.Background(UI.Body, new Color32(17, 30, 49, 255));
+            ChronicleUI.Background(UI.Full, new Color32(17, 30, 49, 255));
             var page = UI.Page();
-            UI.Picture(ChronicleUI.Rect(page, "Leaf frame", Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero), "Design/credits_frame");
+            UI.Backdrop("Design/credits_frame");
             UI.Heading(page, "Credits", 74, 0, 259, 820, 100);
             UI.Line(page, "Developed by", 29, 0, 191, 620, 43, ChronicleUI.Paper);
             string[] names = { "Llewelyn Rocamora", "Nash Laurenti Abrenica", "Ezekel Paul Anton Limjoco" };
@@ -365,9 +352,9 @@ namespace AntingAnting
 
         void DrawLoading(string sceneName)
         {
-            ChronicleUI.Background(UI.Body, new Color32(19, 26, 56, 255));
+            ChronicleUI.Background(UI.Full, new Color32(19, 26, 56, 255));
             var page = UI.Page();
-            UI.Picture(ChronicleUI.Rect(page, "Forest frame", Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero), "Design/loading_frame");
+            UI.Backdrop("Design/loading_frame");
             int index = Array.IndexOf(stageScenes, sceneName);
             string destination = index >= 0 ? Campaign.Names[index] : sceneName switch
             {
@@ -488,18 +475,28 @@ namespace AntingAnting
         void DrawControls(bool customize)
         {
             panel = "controls";
-            ModalBackdrop(fillMenuBackground: true);
+            ModalBackdrop();
             var card = UI.Card("Controls", 1150, 654, shadeOpacity: .23f);
             UI.IconButton(card, "Back", "back", new Vector2(0, 1), 48, -46, 53, EnterSettings, "orange_square_blank");
             UI.Button(card, "How to play", -135, 201, 252, 54, () => DrawControls(false), !customize);
             UI.Button(card, "Customize", 135, 201, 252, 54, () => DrawControls(true), customize);
-            if (customize) Customize(card);
+            if (customize)
+            {
+                UI.Button(card, editingMap ? "Stage controls" : "Map controls", 405, 201, 235, 54, () =>
+                {
+                    editingMap = !editingMap;
+                    selectedControl = editingMap ? "Interact" : "Move";
+                    DrawControls(true);
+                });
+                Customize(card);
+            }
             else HowToPlay(card);
         }
 
         void BeginControlDraft()
         {
             selectedControl = "Move";
+            editingMap = false;
             draftPlacement = Prefs.placement.Copy();
         }
 
@@ -509,16 +506,15 @@ namespace AntingAnting
         {
             var view=ChronicleUI.Rect(area,"Gameplay backdrop",Vector2.zero,Vector2.one,Vector2.zero,Vector2.zero);
             var image=UI.Picture(view,art);
-            FitControlPicture(image,area);
+            FitPicture(image,area);
             return image;
         }
 
-        static void FitControlPicture(RawImage image, RectTransform area)
+        static void FitPicture(RawImage image, RectTransform area)
         {
             float aspect=area.rect.width/area.rect.height;
             float source=(float)image.texture.width/image.texture.height;
-            float width=Mathf.Min(1,aspect/source), height=Mathf.Min(1,source/aspect);
-            image.uvRect=new Rect((1-width)*.5f,(1-height)*.5f,width,height);
+            image.uvRect=ChronicleUI.ArtworkCrop(aspect,source,false);
         }
 
         void HowToPlay(RectTransform card)
@@ -603,10 +599,12 @@ namespace AntingAnting
                 }, preset == draftPlacement.preset, captionSize: 18);
             }
             var preview = ChronicleUI.At(card, "Live preview", Center, -170, -41, 704, 396);
-            var stagePicture=DrawControlStage(preview,Resources.Load<Texture2D>("JuanTamadBackgrounds/02-Haunted-Forest/Base"));
+            var stagePicture=DrawControlStage(preview, editingMap ? Illustrations.Texture("Maps/" + (Save?.mapState ?? 0)) :
+                Resources.Load<Texture2D>("JuanTamadBackgrounds/02-Haunted-Forest/Base"));
 
             var vitals=ChronicleUI.At(preview,"Player status",Vector2.up,0,0,320,98);
             vitals.pivot=Vector2.up;
+            vitals.gameObject.SetActive(!editingMap);
             var healthText=UI.PlayerHealth(vitals,out var previewFill);
             int hp=stage?.Juan.HP ?? Balance.health;
             healthText.text=$"{hp} / {Balance.health}";
@@ -651,11 +649,11 @@ namespace AntingAnting
             {
                 help.text=overlaps?"Controls overlap. Drag them apart.":"Tap a control to edit it. Drag to move it.";
                 apply.interactable=!overlaps;
-            },EquippedAbility);
+            },EquippedAbility,editingMap);
             Select(selectedControl);
             UI.FitControlPreview(preview,()=>
             {
-                FitControlPicture(stagePicture,preview);
+                FitPicture(stagePicture,preview);
                 vitals.localScale=Vector3.one*(preview.rect.height/720f);
                 show(selectedControl);
             });

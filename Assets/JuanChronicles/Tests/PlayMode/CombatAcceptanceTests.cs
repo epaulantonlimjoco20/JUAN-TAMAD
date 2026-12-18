@@ -69,7 +69,8 @@ public partial class CampaignPlayTests
         int originalWidth=Screen.width,originalHeight=Screen.height;
         var originalMode=Screen.fullScreenMode;
         bool window=Application.platform==RuntimePlatform.WindowsPlayer;
-        var sizes=window?new[]{new Vector2Int(1280,720),new Vector2Int(1080,540),new Vector2Int(1170,540),new Vector2Int(1200,540),new Vector2Int(960,720)}:
+        var sizes=window?new[]{new Vector2Int(1280,720),new Vector2Int(1920,1080),new Vector2Int(2160,1080),
+            new Vector2Int(2340,1080),new Vector2Int(2400,1080),new Vector2Int(2520,1080),new Vector2Int(2560,1600),new Vector2Int(960,720)}:
             new[]{new Vector2Int(originalWidth,originalHeight)};
         var corners=new Vector3[4];
         try
@@ -92,16 +93,19 @@ public partial class CampaignPlayTests
                     Assert.That(scene.view.rect,Is.EqualTo(new Rect(0,0,1,1)),"The world draws behind the touch controls");
                     var water=scene.view.WorldToScreenPoint(new Vector3(9.5f,waterline));
                     Assert.That(water.y,Is.GreaterThan(Screen.height*.19f),"The central waterline stays in view");
+                    var safeBounds = new Vector3[4];
+                    game.UI.Safe.GetWorldCorners(safeBounds);
                     foreach(var pad in pads)
                     {
                         ((RectTransform)pad.transform).GetWorldCorners(corners);
-                        float expected=Screen.safeArea.height*ControlPlacement.Size(pad.action)*scale/720f;
+                        float expected=(safeBounds[2].y-safeBounds[0].y)*ControlPlacement.Size(pad.action)*scale/720f;
                         Assert.That(corners[2].y-corners[0].y,Is.EqualTo(expected).Within(2),pad.action+" is sized from usable screen height");
-                        Assert.That(corners[0].x,Is.GreaterThanOrEqualTo(Screen.safeArea.xMin-1));
-                        Assert.That(corners[0].y,Is.GreaterThanOrEqualTo(Screen.safeArea.yMin-1));
-                        Assert.That(corners[2].x,Is.LessThanOrEqualTo(Screen.safeArea.xMax+1));
-                        Assert.That(corners[2].y,Is.LessThanOrEqualTo(Screen.safeArea.yMax+1));
-                        Assert.That(water.x<corners[0].x || water.x>corners[2].x,
+                        pad.hit.GetWorldCorners(corners);
+                        Assert.That(corners[0].x,Is.GreaterThanOrEqualTo(safeBounds[0].x-1));
+                        Assert.That(corners[0].y,Is.GreaterThanOrEqualTo(safeBounds[0].y-1));
+                        Assert.That(corners[2].x,Is.LessThanOrEqualTo(safeBounds[2].x+1));
+                        Assert.That(corners[2].y,Is.LessThanOrEqualTo(safeBounds[2].y+1));
+                        Assert.That(FingerControl.Contains(pad.hit,water,null),Is.False,
                             "The touch controls leave the central route clear");
                     }
                     TestContext.Out.WriteLine($"{Application.platform} {Screen.width}x{Screen.height}, control scale {scale:F1}, waterline {water.y:F0}px.");

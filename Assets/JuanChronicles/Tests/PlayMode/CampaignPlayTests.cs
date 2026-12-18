@@ -292,6 +292,60 @@ public partial class CampaignPlayTests
         return RectTransformUtility.WorldToScreenPoint(null,p.transform.position);
     }
     [UnityTest]
+    public IEnumerator ExpandedHitAreasAndMovingAimSurviveFocusChanges()
+    {
+        Stage("bayan",false);
+        yield return SceneManager.LoadSceneAsync("BurningBayan");
+        yield return StageReady("bayan");
+        AddTestTouchscreen();
+        Time.timeScale=0;
+        Canvas.ForceUpdateCanvases();
+        foreach(var control in Game.UI.Body.GetComponentsInChildren<FingerControl>())
+        {
+            var hit=control.hit;
+            var results=new System.Collections.Generic.List<RaycastResult>();
+            foreach(var direction in new[]{Vector2.left,Vector2.right,Vector2.up,Vector2.down})
+            {
+                var point=RectTransformUtility.WorldToScreenPoint(null,hit.TransformPoint(direction*hit.rect.width*.49f));
+                EventSystem.current.RaycastAll(new PointerEventData(EventSystem.current){position=point},results);
+                Assert.That(results.Count,Is.EqualTo(1),control.action);
+                Assert.That(results[0].gameObject.GetComponentInParent<FingerControl>(),Is.SameAs(control));
+            }
+        }
+        var move=Pad("Move");
+        var shoot=Pad("Attack");
+        Finger(1,TouchPhase.Began,move);
+        Finger(2,TouchPhase.Began,shoot);
+        yield return null;
+        Finger(1,TouchPhase.Moved,move+Vector2.right*Screen.height*.07f);
+        for(int i=0;i<8;i++)
+        {
+            Vector2 direction=Quaternion.Euler(0,0,i*45)*Vector3.right;
+            Finger(2,TouchPhase.Moved,shoot+direction*Screen.height*.07f);
+            yield return Until(()=>Game.Input.Fire && Game.Input.Move.x>.2f &&
+                Vector2.Dot(Game.Input.Aim,direction)>.99f,"Moving aim "+i);
+        }
+        Finger(3,TouchPhase.Began,Pad("Special"));
+        yield return null;
+        yield return null;
+        Assert.That(Game.Input.Take("Special"),Is.True);
+        Assert.That(Game.Input.Fire && Game.Input.Move.x>.2f);
+        Game.SendMessage("OnApplicationFocus",false);
+        Game.SendMessage("OnApplicationPause",true);
+        Assert.That(Game.Input.Move,Is.EqualTo(Vector2.zero));
+        Assert.That(Game.Input.Fire,Is.False);
+        Game.SendMessage("OnApplicationFocus",true);
+        Assert.That(Game.Modal && !Game.Input.Ready);
+        for(int id=1;id<=3;id++)Finger(id,TouchPhase.Canceled,move);
+        Game.SendMessage("OnApplicationPause",false);
+        yield return Until(()=>Game.Input.Ready,"Focus restored");
+        Button("Resume").onClick.Invoke();
+        yield return StageReady("bayan");
+        Assert.That(Game.Input.Aim,Is.EqualTo(Vector2.zero));
+        Assert.That(Game.Input.Move,Is.EqualTo(Vector2.zero));
+    }
+
+    [UnityTest]
     public IEnumerator ThreePointersOnBayanControlsRemainIndependent()
     {
         Stage("bayan",false);
@@ -311,7 +365,9 @@ public partial class CampaignPlayTests
         Assert.That(Game.Input.Fire && Game.Input.Move.x>.2f,Is.True);
         Vector2 dodge=Pad("Dodge");
         Finger(4,TouchPhase.Began,dodge);
-        yield return Until(()=>hero.Body.linearVelocity.x>10 && Game.Input.Fire && Game.Input.Move.x>.2f,"Move + fire + dodge");
+        yield return Until(()=>hero.DodgeRemaining>0 &&
+            Mathf.Abs(hero.Body.linearVelocity.x-Game.Balance.dodgeSpeed)<.05f &&
+            Game.Input.Fire && Game.Input.Move.x>.2f,"Move + fire + dodge");
         Vector2 outside=dodge+Vector2.up*Screen.height*.32f;
         Finger(4,TouchPhase.Moved,outside);yield return null;
         Finger(4,TouchPhase.Ended,outside);yield return null;

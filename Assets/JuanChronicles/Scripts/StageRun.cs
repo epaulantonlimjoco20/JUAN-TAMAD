@@ -618,6 +618,13 @@ namespace AntingAnting
         public void Defeat(){if(lost)return;lost=true;Game.Audio.PlayOutcome(false);Game.Fail();}
         public void Sound(string name)=>Game.Audio.Play(name);
         public void Shake(float strength){if(!Game.Prefs.reducedMotion && !Game.Prefs.disableCameraShake)shake=strength;}
+        // A rotation or multi-window resize can also happen behind a dialog.
+        float framedAspect;
+        public void RefreshBackdrop()
+        {
+            if (!Mathf.Approximately(camera.aspect,framedAspect)) FrameCamera(0,true);
+        }
+
         public void FrameCamera(float dt,bool snap=false)
         {
             float x=Index==2 || inArena?ArenaCenter:Juan.Foot.x+follow.LookAhead(Juan.Body.linearVelocity.x,dt);
@@ -637,7 +644,9 @@ namespace AntingAnting
             var eye=camera.transform.position;
             if(Index!=2)eye.x=Mathf.Clamp(eye.x,half,Config.length-half);
             camera.transform.position=eye;
+            if (!Game.Modal) Game.UI.KeepPlayerVisible(camera.WorldToScreenPoint(Juan.Center));
             float travel=Index==2?progress/Config.bossGate:Mathf.InverseLerp(half,Config.length-half,eye.x);
+            framedAspect=camera.aspect;
             background.Frame(camera,travel);
             river?.Frame(Game.Prefs.reducedMotion);
             if(river!=null)Juan.RideSwell(river.RiderOffset(Juan.transform.position), river.RockAngle);

@@ -16,9 +16,14 @@ namespace AntingAnting
         static readonly Vector2 Center = Vector2.one * .5f;
         static readonly Vector2 Top = new Vector2(.5f, 1);
         static readonly Dictionary<string, Sprite> art = new Dictionary<string, Sprite>();
-        readonly List<RectTransform> livePads=new List<RectTransform>(7);
+        readonly List<PadView> livePads = new List<PadView>(7);
 
         public readonly RectTransform ScreenRoot, Safe;
+        public RectTransform Full { get; private set; }
+        readonly MobileDisplay display;
+        RawImage backdrop;
+        bool porch;
+        float density;
         public RectTransform Body { get; private set; }
         readonly Font bodyFont, emphasisFont, headingFont;
         readonly ChronicleInput input;
@@ -46,8 +51,9 @@ namespace AntingAnting
         }
         ActionMeter jumpMeter,dodgeMeter,specialMeter;
 
-        public ChronicleUI(Transform host, ChronicleInput input, Preferences settings)
+        public ChronicleUI(Transform host, ChronicleInput input, Preferences settings, MobileDisplay display)
         {
+            this.display = display;
             this.input = input;
             this.settings = settings;
             var view = new GameObject("Komiks UI", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
@@ -57,12 +63,14 @@ namespace AntingAnting
             var scaler = view.GetComponent<CanvasScaler>();
             scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
             scaler.referenceResolution = new Vector2(1280, 720);
-            scaler.matchWidthOrHeight = .75f;
+            scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand;
             ScreenRoot = (RectTransform)canvas.transform;
             Safe = Rect(ScreenRoot, "Safe area", Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
             var events = new GameObject("UI input", typeof(EventSystem), typeof(InputSystemUIInputModule));
             events.transform.SetParent(host, false);
-            events.GetComponent<InputSystemUIInputModule>().AssignDefaultActions();
+            // The module installs its default multi-touch actions in OnEnable.
+            events.GetComponent<InputSystemUIInputModule>().pointerBehavior =
+                UIPointerBehavior.SingleMouseOrPenButMultiTouchAndTrack;
             bodyFont = Resources.Load<Font>("Chronicles/Typography/Carlito-Regular");
             emphasisFont = Resources.Load<Font>("Chronicles/Typography/Carlito-Bold");
             headingFont = Resources.Load<Font>("Chronicles/Typography/DynaPuff-SemiBold");
@@ -72,22 +80,24 @@ namespace AntingAnting
 
         public void Fit()
         {
-            var safe = Screen.safeArea;
-            if (safe != safeLast || width != Screen.width || height != Screen.height)
+            int w = Math.Max(1, Screen.width), h = Math.Max(1, Screen.height);
+            var safe = display.SafeArea(w, h);
+            bool resized = safe != safeLast || width != w || height != h || density != display.Density;
+            if (resized)
             {
-                width = Math.Max(1, Screen.width);
-                height = Math.Max(1, Screen.height);
+                width = w;
+                height = h;
+                density = display.Density;
                 safeLast = safe;
-                Safe.anchorMin = new Vector2(safe.xMin / width, safe.yMin / height);
-                Safe.anchorMax = new Vector2(safe.xMax / width, safe.yMax / height);
+                Safe.anchorMin = new Vector2(safe.xMin / w, safe.yMin / h);
+                Safe.anchorMax = new Vector2(safe.xMax / w, safe.yMax / h);
+                FitArtwork();
             }
-            if(Safe.rect.size!=layoutArea)
-            {
-                layoutArea=Safe.rect.size;
-                layoutPads?.Invoke();
-            }
+            if (!resized && layoutArea == Safe.rect.size) return;
+            layoutArea = Safe.rect.size;
             FitToSafe(page);
             FitToSafe(saveOverlay);
+            layoutPads?.Invoke();
         }
 
         void FitToSafe(RectTransform frame)
@@ -106,6 +116,14 @@ namespace AntingAnting
                 Body.gameObject.SetActive(false);
                 UnityEngine.Object.Destroy(Body.gameObject);
             }
+            if (Full)
+            {
+                Full.gameObject.SetActive(false);
+                UnityEngine.Object.Destroy(Full.gameObject);
+            }
+            backdrop = null;
+            Full = Rect(ScreenRoot, "Full screen", Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
+            Full.SetAsFirstSibling();
             Body = Rect(Safe, "View", Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
             health = key = boss = objective = toast = interaction = null;
             bossPanel = objectivePanel = toastPanel = interactPad = page = null;
@@ -297,7 +315,10 @@ namespace AntingAnting
         public RectTransform Card(string title, float w, float h, Transform parent = null, float shadeOpacity = .72f)
         {
             var shade = Rect(parent ? parent : Page(), "Overlay", Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
-            Background(shade, new Color(.08f, .045f, .10f, shadeOpacity), true);
+            var tint = new Color(.08f, .045f, .10f, shadeOpacity);
+            if (!parent)
+                Background(Rect(Full, "Dimmer", Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero), tint);
+            Background(shade, parent ? tint : Color.clear, true);
             var card = At(shade, title, Center, 0, 0, w, h);
             Skin(card, "indigo_modal_blank", true);
             var header = At(card, "Heading plate", Top, 0, -41, Mathf.Min(w - 36, Mathf.Max(289, title.Length * 20 + 78)), 72);
@@ -319,20 +340,39 @@ namespace AntingAnting
             return image;
         }
 
-        public void Backdrop(string path)
+        public RawImage Backdrop(string path)
         {
-            var r = Rect(Body, "Illustrated background", Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
-            var image = Picture(r, path);
-            var fit = r.gameObject.AddComponent<AspectRatioFitter>();
-            fit.aspectRatio = (float)image.texture.width / image.texture.height;
-            fit.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
+            var r = Rect(Full, "Illustrated background", Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
+            backdrop = Picture(r, path);
+            porch = path == "Design/porch";
+            FitArtwork();
+            return backdrop;
+        }
+
+        void FitArtwork()
+        {
+            if (!backdrop) return;
+            float aspect = (float)width / height;
+            float source = (float)backdrop.texture.width / backdrop.texture.height;
+            backdrop.uvRect = ArtworkCrop(aspect, source, porch);
+        }
+
+        public static Rect ArtworkCrop(float aspect, float source, bool porch)
+        {
+            // On wide phones extend only the landscape at the left of the porch
+            // using mirrored texture sampling. Keep Juan's head and feet in frame.
+            float w = Mathf.Min(porch ? 1.4f : 1, aspect / source);
+            float h = w * source / aspect;
+            float x = porch ? (w > 1 ? 1 - w : (1 - w) * .78f) : (1 - w) * .5f;
+            return new Rect(x, (1 - h) * .5f, w, h);
         }
 
         sealed class PadView
         {
-            public RectTransform rect;
+            public RectTransform rect, hit;
             public CanvasGroup opacity;
             public Image highlight;
+            public float opacitySetting;
         }
 
         static RectTransform PadGroup(Transform parent, string name)
@@ -342,7 +382,8 @@ namespace AntingAnting
         {
             float size = ControlPlacement.Size(action);
             var pad = At(parent, action, Center, 0, 0, size, size);
-            Background(pad, Color.clear, true);
+            var hit = At(pad, "Touch target", Center, 0, 0, size, size);
+            Background(hit, Color.clear, true);
             var selection = Skin(At(pad, "Selected control", Center, 0, 0, size + 12, size + 12), "joystick_ring");
             selection.color = Gold;
             selection.enabled = false;
@@ -364,82 +405,56 @@ namespace AntingAnting
                 OutlineText(label);
                 if (live && action == "Interact") interaction = label;
             }
+            var view = new PadView { rect = pad, hit = hit, opacity = pad.gameObject.AddComponent<CanvasGroup>(), highlight = selection };
             if (live)
             {
                 var finger = pad.gameObject.AddComponent<FingerControl>();
-                livePads.Add(pad);
+                livePads.Add(view);
+                finger.hit = hit;
                 finger.action = action;
                 finger.input = input;
                 finger.face = face;
                 finger.knob = thumb;
                 if (action == "Interact") interactPad = pad;
             }
-            return new PadView { rect = pad, opacity = pad.gameObject.AddComponent<CanvasGroup>(), highlight = selection };
+            return view;
         }
 
         public bool IsUnderTouchPad(Vector2 screenPoint)
         {
             foreach (var pad in livePads)
-                if (pad.gameObject.activeInHierarchy && FingerControl.Contains(pad,screenPoint,null)) return true;
+                if (pad.rect.gameObject.activeInHierarchy && FingerControl.Contains(pad.rect,screenPoint,null)) return true;
             return false;
         }
 
-        static void LayoutPad(PadView pad, ControlPlacement placement, RectTransform area, float preview = 1, bool selected = false)
+        // Near a camera limit Juan can walk directly behind a stick. Leave
+        // its capture and position intact and reduce only the visual opacity.
+        public void KeepPlayerVisible(Vector2 screenPoint)
+        {
+            foreach (var pad in livePads)
+            {
+                if (!pad.rect.gameObject.activeInHierarchy) continue;
+                float radius = pad.rect.rect.width * pad.rect.lossyScale.x * .65f;
+                bool overPlayer = ((Vector2)pad.rect.position - screenPoint).sqrMagnitude < radius * radius;
+                float opacity = overPlayer ? Mathf.Min(.32f, pad.opacitySetting) : pad.opacitySetting;
+                if (pad.opacity.alpha != opacity) pad.opacity.alpha = opacity;
+            }
+        }
+
+        float MinimumTouchSize => 48 * density * 720 / Mathf.Max(1, safeLast.height);
+
+        static void LayoutPad(PadView pad, ControlPlacement placement, RectTransform area,
+            ControlLayout.Target target, bool selected = false)
         {
             string action = pad.rect.name;
-            var value = placement.Read(action);
-            Vector2 center = placement.Position(action);
-            float scale = value.Scale * preview;
-            float radius = ControlPlacement.Size(action) * scale * .5f + 4;
-            center = ClampPadCenter(center,area,radius);
-            pad.rect.anchorMin = pad.rect.anchorMax = center;
+            float scale = placement.VisualScale(action);
+            pad.rect.anchorMin = pad.rect.anchorMax = target.anchor;
             pad.rect.anchoredPosition = Vector2.zero;
-            pad.rect.localScale = Vector3.one * scale;
-            pad.opacity.alpha = value.Opacity;
+            pad.rect.localScale = Vector3.one * (scale * area.rect.height / 720f);
+            pad.hit.sizeDelta = Vector2.one * (target.diameter / scale);
+            pad.opacity.alpha = pad.opacitySetting = placement.Read(action).Opacity;
             pad.highlight.enabled = selected;
-            if (selected) pad.highlight.transform.parent.SetAsLastSibling();
-        }
-
-        static Vector2 ClampPadCenter(Vector2 center, RectTransform area,float radius)
-        {
-            var margin = new Vector2(Mathf.Min(.5f, radius / Mathf.Max(1, area.rect.width)),
-                Mathf.Min(.5f, radius / Mathf.Max(1, area.rect.height)));
-            return new Vector2(Mathf.Clamp(center.x, margin.x, 1-margin.x),Mathf.Clamp(center.y, margin.y, 1-margin.y));
-        }
-
-        // Only needed after clamping a saved layout to a different safe area.
-        // Earlier controls keep their anchors; choose the nearest free position for the next.
-        static void SeparatePads(List<PadView> pads, RectTransform area)
-        {
-            Vector2 bounds=area.rect.size;
-            for(int i=1;i<pads.Count;i++)
-            {
-                var pad=pads[i].rect;
-                float radius=pad.rect.width*pad.localScale.x*.5f;
-                Vector2 desired=Vector2.Scale(pad.anchorMin,bounds);
-                bool Free(Vector2 center)
-                {
-                    for(int j=0;j<i;j++)
-                    {
-                        var other=pads[j].rect;
-                        float reach=radius+other.rect.width*other.localScale.x*.5f;
-                        if((Vector2.Scale(other.anchorMin,bounds)-center).sqrMagnitude<reach*reach)return false;
-                    }
-                    return true;
-                }
-                if(Free(desired))continue;
-                Vector2 best=desired;
-                float distance=float.PositiveInfinity;
-                float step=Mathf.Max(1,bounds.y/60);
-                for(float y=radius;y<=bounds.y-radius;y+=step)
-                for(float x=radius;x<=bounds.x-radius;x+=step)
-                {
-                    Vector2 candidate=new Vector2(x,y);
-                    float delta=(candidate-desired).sqrMagnitude;
-                    if(delta<distance && Free(candidate)){best=candidate;distance=delta;}
-                }
-                pad.anchorMin=pad.anchorMax=new Vector2(best.x/bounds.x,best.y/bounds.y);
-            }
+            if (selected) pad.rect.SetAsLastSibling();
         }
 
         internal static string PadIcon(string action,string equipped) => action switch
@@ -451,7 +466,9 @@ namespace AntingAnting
         public RectTransform LessonPad(RectTransform trail, string action, string icon, ControlPlacement placement)
         {
             var pad = Pad(trail, action, icon, live: false);
-            LayoutPad(pad, placement, trail, .78f);
+            var layout = new ControlLayout();
+            layout.Arrange(placement, ControlPlacement.StageActions, trail.rect.width / trail.rect.height, MinimumTouchSize);
+            LayoutPad(pad, placement, trail, layout[Array.IndexOf(ControlPlacement.StageActions, action)]);
             // A lesson shows one control at a time, at full contrast against the illustration.
             pad.opacity.alpha = 1;
             pad.opacity.blocksRaycasts = false;
@@ -462,7 +479,7 @@ namespace AntingAnting
         {
             layoutPads=()=>
             {
-                float aspect=Safe.rect.width/Mathf.Max(1,Safe.rect.height);
+                float aspect=Mathf.Max(1,Safe.rect.width/Mathf.Max(1,Safe.rect.height));
                 float width=Mathf.Min(704f,396f*aspect);
                 preview.sizeDelta=new Vector2(width,width/aspect);
                 refresh();
@@ -470,40 +487,39 @@ namespace AntingAnting
             layoutPads();
         }
 
-        public Action<string> ControlPreview(RectTransform parent, ControlPlacement placement, Action<string> selected, Action moved, Action<bool> overlapChanged,string equipped)
+        public Action<string> ControlPreview(RectTransform parent, ControlPlacement placement,
+            Action<string> selected, Action moved, Action<bool> overlapChanged, string equipped, bool map)
         {
             var pads = new List<PadView>();
-            Action<string> show = action =>
+            var layout = new ControlLayout();
+            var actions = map ? ControlPlacement.MapActions : ControlPlacement.StageActions;
+            bool dragging = false;
+            void Show(string selectedAction)
             {
-                float scale = parent.rect.height / 720f;
-                foreach (var view in pads) LayoutPad(view, placement, parent, scale, action == view.rect.name);
-                bool overlaps=false;
-                for(int i=0;i<pads.Count;i++)
-                    for(int j=0;j<i;j++)
-                    {
-                        var a=pads[i].rect;var b=pads[j].rect;
-                        float reach=(a.rect.width*a.localScale.x+b.rect.width*b.localScale.x)*.5f;
-                        if((a.localPosition-b.localPosition).sqrMagnitude < reach*reach)overlaps=true;
-                    }
-                overlapChanged(overlaps);
-            };
-            foreach (string action in ControlPlacement.StageActions)
+                layout.Arrange(placement, actions, parent.rect.width / parent.rect.height, MinimumTouchSize, !dragging);
+                for (int i = 0; i < pads.Count; i++)
+                    LayoutPad(pads[i], placement, parent, layout[i], selectedAction == actions[i]);
+                overlapChanged(dragging && layout.Overlap);
+            }
+            foreach (string action in actions)
             {
                 var view = Pad(parent, action, PadIcon(action,equipped), live: false);
                 pads.Add(view);
                 var drag = view.rect.gameObject.AddComponent<ControlPositionDrag>();
+                drag.Hit = view.hit;
                 drag.Area = parent;
                 drag.ActionName = action;
                 drag.Select = selected;
                 drag.Move = (name, point) =>
                 {
-                    float radius=view.rect.rect.width*view.rect.localScale.x*.5f+4;
-                    placement.Move(name, ClampPadCenter(point,parent,radius));
-                    show(name);
+                    dragging = true;
+                    placement.Move(name, point);
+                    Show(name);
+                    placement.Move(name, view.rect.anchorMin);
                     moved();
                 };
             }
-            return show;
+            return Show;
         }
 
         public void Controls(bool stage, string ability = "shield", Action collection = null)
@@ -513,11 +529,14 @@ namespace AntingAnting
             var right = PadGroup(Body, "Actions");
             var pause = PadGroup(Body, "Pause corner");
             var placement = settings.placement;
-            var pads = new List<PadView> { Pad(left, "Move", "joystick_ring"), Pad(pause, "Pause", "pause") };
+            var actions = stage ? ControlPlacement.StageActions : ControlPlacement.MapActions;
+            var layout = new ControlLayout();
+            var pads = new List<PadView> { Pad(left, "Move", "joystick_ring") };
             if (stage)
             {
-                foreach (string action in new[] { "Attack", "Dodge", "Jump", "Special" })
+                foreach (string action in actions)
                 {
+                    if (action == "Move" || action == "Pause") continue;
                     var pad=Pad(right,action,PadIcon(action,ability));
                     pads.Add(pad);
                     if(action=="Jump")jumpMeter=MeterOnButton(pad);
@@ -530,14 +549,15 @@ namespace AntingAnting
                 pads.Add(Pad(right, "Interact", "interact", "Enter"));
                 interactPad.gameObject.SetActive(false);
             }
+            pads.Add(Pad(pause, "Pause", "pause"));
             layoutPads = () =>
             {
-                foreach (var pad in pads) LayoutPad(pad, placement, Body, Body.rect.height/720f);
-                SeparatePads(pads, Body);
+                layout.Arrange(placement, actions, Body.rect.width / Mathf.Max(1, Body.rect.height), MinimumTouchSize);
+                for (int i = 0; i < pads.Count; i++) LayoutPad(pads[i], placement, Body, layout[i]);
                 if (interaction)
                 {
                     var caption = interaction.rectTransform;
-                    float scale = interactPad.localScale.x;
+                    float scale = Mathf.Max(.001f, interactPad.localScale.x);
                     float radius = interactPad.rect.height * scale * .5f;
                     var area = Body.rect.size;
                     Vector2 center = interactPad.anchorMin * area;
@@ -559,6 +579,10 @@ namespace AntingAnting
                 Skin(titlePlate, "plum_nameplate_blank");
                 boss = Label(Rect(titlePlate, "Boss", Vector2.zero, Vector2.one, Vector2.zero, new Vector2(-50, -10)),
                     "", 34, Paper, display: true);
+                boss.resizeTextForBestFit = true;
+                boss.resizeTextMinSize = 22;
+                boss.resizeTextMaxSize = 34;
+                boss.horizontalOverflow = HorizontalWrapMode.Wrap;
                 bossFill = Meter(At(bossPanel, "Boss health", Center, 0, -29, 285, 20));
                 bossPanel.gameObject.SetActive(false);
             }
@@ -699,7 +723,7 @@ namespace AntingAnting
                 Set(boss, enemy.HudName);
                 bossFill.fillAmount = enemy.HealthFraction;
             }
-            Guide(guide);
+            Guide(enemy ? "" : guide);
         }
 
         public void MapStatus(string time, int keys, string prompt, string guide)
@@ -722,7 +746,7 @@ namespace AntingAnting
         void FitGuide()
         {
             // Leave the player gauges or the map clock clear on the left of the centered plaque.
-            float sideSpace = interactPad ? 262 : 330;
+            const float sideSpace = 330;
             float available = Mathf.Max(200, Body.rect.width - 2 * sideSpace);
             float width = Mathf.Clamp(Mathf.Ceil(objective.preferredWidth) + 60, 200, available);
             objectivePanel.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, width);

@@ -274,7 +274,7 @@ public partial class CampaignPlayTests
         Button("Controls").onClick.Invoke();
         RectTransform CheckPreview(string areaName)
         {
-            var backdrop = Game.UI.Body.Find("Illustrated background").GetComponent<RawImage>();
+            var backdrop = Game.UI.Full.Find("Illustrated background").GetComponent<RawImage>();
             Assert.That(backdrop.texture, Is.SameAs(Resources.Load<Texture2D>("Chronicles/Design/porch")));
             var picture = Game.UI.Body.GetComponentsInChildren<RawImage>().Single(image => image.name == "Gameplay backdrop");
             Assert.That(picture.texture, Is.SameAs(Resources.Load<Texture2D>(areaName=="Practice trail"?"Chronicles/Design/controls_trail":"JuanTamadBackgrounds/02-Haunted-Forest/Base")));
@@ -364,13 +364,20 @@ public partial class CampaignPlayTests
         var corners = new Vector3[4];
         try
         {
-            foreach (float aspect in new[] { 16f / 9f, 18f / 9f, 19.5f / 9f, 20f / 9f })
+            foreach (float aspect in new[] { 16f / 9f, 18f / 9f, 19.5f / 9f, 20f / 9f, 21f / 9f, 16f / 10f, 4f / 3f })
             {
                 var display = new Vector2(Mathf.Min(1, aspect / native), Mathf.Min(1, native / aspect));
                 safe.anchorMin = Vector2.one * .5f - display * .5f + Vector2.Scale(display, new Vector2(.022f, .016f));
                 safe.anchorMax = Vector2.one * .5f + display * .5f - Vector2.Scale(display, new Vector2(.029f, .018f));
                 yield return null;
                 Canvas.ForceUpdateCanvases();
+                var painting = Game.UI.Full.Find("Illustrated background").GetComponent<RawImage>();
+                painting.rectTransform.GetWorldCorners(corners);
+                Assert.That(corners[0].x, Is.LessThanOrEqualTo(.5f));
+                Assert.That(corners[0].y, Is.LessThanOrEqualTo(.5f));
+                Assert.That(corners[2].x, Is.GreaterThanOrEqualTo(Screen.width-.5f));
+                Assert.That(corners[2].y, Is.GreaterThanOrEqualTo(Screen.height-.5f));
+                Assert.That(painting.raycastTarget, Is.False);
                 foreach (var label in labels)
                 {
                     label.rectTransform.GetWorldCorners(corners);

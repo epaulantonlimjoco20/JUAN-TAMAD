@@ -12,6 +12,7 @@ namespace AntingAnting
         public struct Offset
         {
             public float x, y, scale, opacity;
+            public bool edgeRelative;
 
             [JsonIgnore] public Vector2 Position => new Vector2(x, y);
             [JsonIgnore] public float Scale => float.IsFinite(scale) && scale > 0 ? Mathf.Clamp(scale, Preferences.MinControlSize, Preferences.MaxControlSize) : 1;
@@ -20,11 +21,13 @@ namespace AntingAnting
 
         public static readonly string[] Actions = { "Move", "Attack", "Jump", "Dodge", "Special", "Interact", "Pause" };
         public static readonly string[] StageActions = { "Move", "Attack", "Jump", "Dodge", "Special", "Pause" };
+        public static readonly string[] MapActions = { "Move", "Interact", "Pause" };
         public static string Label(string action) => action=="Attack" ? "Aim / Shoot" : action;
         static readonly Vector2 Design = new Vector2(1280, 720);
         public Offset move, attack, dodge, jump, special, interact, pause;
         public bool normalized;
         public int layoutVersion;
+        public bool legacySizing;
         public string preset = "Default";
 
         public ControlPlacement Copy() => (ControlPlacement)MemberwiseClone();
@@ -33,9 +36,16 @@ namespace AntingAnting
         {
             if (normalized)
             {
-                if (layoutVersion < 2 && (preset == "Default" || preset == "Compact" || preset == "Left-handed" || preset == "Right-handed"))
-                    UsePreset(preset);
-                layoutVersion=2;
+                if (layoutVersion < 3)
+                {
+                    if (preset is "Default" or "Compact" or "Left-handed" or "Right-handed")
+                        UsePreset(preset);
+                    else
+                    {
+                        legacySizing = true;
+                        layoutVersion = 3;
+                    }
+                }
                 return;
             }
             bool customized = legacySize!=1 || (legacyOpacity!=.72f && legacyOpacity!=Preferences.DefaultControlOpacity);
@@ -59,7 +69,8 @@ namespace AntingAnting
             }
             preset = "Custom";
             normalized = true;
-            layoutVersion = 2;
+            layoutVersion = 3;
+            legacySizing = true;
         }
 
         public void Reset() => UsePreset("Default");
@@ -73,7 +84,8 @@ namespace AntingAnting
             }
             preset = name;
             normalized = true;
-            layoutVersion = 2;
+            layoutVersion = 3;
+            legacySizing = false;
             foreach (string action in Actions)
             {
                 var center = Default(action);
@@ -87,7 +99,7 @@ namespace AntingAnting
                 }
                 Write(action, new Offset
                 {
-                    x = center.x, y = center.y, scale = scale,
+                    x = center.x, y = center.y, scale = scale, edgeRelative = true,
                     opacity = Preferences.DefaultControlOpacity
                 });
             }
@@ -95,13 +107,13 @@ namespace AntingAnting
 
         public static Vector2 Default(string action) => action switch
         {
-            "Move" => new Vector2(74f/960,75f/540),
-            "Attack" => new Vector2(877f/960,75f/540),
-            "Dodge" => new Vector2(766f/960,75f/540),
-            "Jump" => new Vector2(877f/960,190f/540),
-            "Special" => new Vector2(793f/960,160f/540),
-            "Interact" => new Vector2(.720f, .165f),
-            "Pause" => new Vector2(.955f, .932f),
+            "Move" => new Vector2(.096f, .17f),
+            "Attack" => new Vector2(.904f, .17f),
+            "Dodge" => new Vector2(.754f, .145f),
+            "Jump" => new Vector2(.933f, .44f),
+            "Special" => new Vector2(.804f, .388f),
+            "Interact" => new Vector2(.9f, .18f),
+            "Pause" => new Vector2(.945f, .905f),
             _ => Vector2.one * .5f
         };
 
@@ -109,10 +121,21 @@ namespace AntingAnting
         {
             "Move" => new Vector2(.085f,.145f), "Attack" => new Vector2(.938f,.123f),
             "Dodge" => new Vector2(.827f,.095f), "Jump" => new Vector2(.934f,.287f),
-            "Special" => new Vector2(.817f,.26f), _ => Default(action)
+            "Special" => new Vector2(.817f,.26f), "Interact" => new Vector2(.72f,.165f),
+            "Pause" => new Vector2(.955f,.932f), _ => Default(action)
         };
 
-        public static float Size(string action) => action switch
+        public static float Enlargement(string action) => action switch
+        {
+            "Move" or "Attack" => 1.35f,
+            "Pause" => 1.25f,
+            _ => 1.30f
+        };
+
+        public float VisualScale(string action) => Read(action).Scale / (legacySizing ? Enlargement(action) : 1);
+        public static float Size(string action) => Enlargement(action) * OriginalSize(action);
+
+        static float OriginalSize(string action) => action switch
         {
             "Move" or "Attack" => 106f * 720/540,
             "Jump" or "Dodge" or "Special" => 65f * 720/540,
@@ -150,6 +173,7 @@ namespace AntingAnting
         public void Move(string action, Vector2 center)
         {
             var value = Read(action);
+            value.edgeRelative = false;
             value.x = Mathf.Clamp01(center.x);
             value.y = Mathf.Clamp01(center.y);
             Write(action, value);
@@ -172,11 +196,12 @@ namespace AntingAnting
         public string ActionName { get; set; }
         public Action<string> Select { get; set; }
         public Action<string, Vector2> Move { get; set; }
+        public RectTransform Hit { get; set; }
         public RectTransform Area { get; set; }
         Vector2 grab;
 
         int? owner;
-        public bool IsRaycastLocationValid(Vector2 point, Camera camera) => FingerControl.Contains((RectTransform)transform,point,camera);
+        public bool IsRaycastLocationValid(Vector2 point, Camera camera) => FingerControl.Contains(Hit,point,camera);
         public void OnPointerDown(PointerEventData e)
         {
             if(owner.HasValue && owner!=e.pointerId)return;
@@ -187,6 +212,7 @@ namespace AntingAnting
         public void OnPointerUp(PointerEventData e){if(owner==e.pointerId)owner=null;}
         public void OnCancel(BaseEventData e)=>owner=null;
         void OnApplicationFocus(bool focused){if(!focused)owner=null;}
+        void OnApplicationPause(bool paused){if(paused)owner=null;}
         void OnDisable()=>owner=null;
 
         public void OnBeginDrag(PointerEventData e)

@@ -7,17 +7,12 @@ namespace AntingAnting
         readonly ChronicleGame game; readonly Camera cam; readonly Transform juan;readonly ReelPlayer drawing;
         readonly Bounds mapBounds;
         readonly int openRegions;
-        readonly SpriteRenderer[] keys = new SpriteRenderer[4];
-        readonly Vector2[] keyFeet = new Vector2[4];
+        readonly Vector2?[] keyFeet = new Vector2?[4];
         readonly IslandDepth depth;
         readonly Transform banca;
         enum FerryPhase { Docked, Approaching, Boarding, Sailing, Disembarking }
         FerryPhase ferryPhase;
         int nextWaterPoint;
-        float keyTime;
-        readonly float[] searchTime=new float[4];
-        readonly bool[] discovered=new bool[4];
-        int nearbyKey=-1;
         bool onVolcano;
         readonly RectTransform[] badges = new RectTransform[4];
         RectTransform selectedNode;
@@ -52,11 +47,6 @@ namespace AntingAnting
                 string region=Campaign.Stages[i];
                 if(!g.Save.unlockedStages.Contains(region) || g.Save.keys.Contains(region))continue;
                 keyFeet[i]=IslandRoads.KeyPosition(i,g.Save.Site(region));
-                string art="Keys/"+region;
-                Vector2 pixels=Illustrations.Flat(art).rect.size;
-                keys[i]=Illustrations.Place(scene.transform,art,keyFeet[i]+Vector2.up*.2f,
-                    pixels*(.46f/Mathf.Max(pixels.x,pixels.y)),4);
-                keys[i].enabled=false;
             }
             int idx=Mathf.Max(0,Campaign.Index(g.Save.returnNode));
             juan=new GameObject("Juan on the island").transform;juan.SetParent(scene.transform,false);
@@ -94,11 +84,15 @@ namespace AntingAnting
             for(int i=0;i<steps;i++)
             {
                 Vector2 next=Constrain(point+step);
-                if(CanStep(point,next)){point=next;continue;}
-                Vector2 slide=Constrain(point+new Vector2(step.x,0));
-                if(CanStep(point,slide))point=slide;
-                slide=Constrain(point+new Vector2(0,step.y));
-                if(CanStep(point,slide))point=slide;
+                if(CanStep(point,next))point=next;
+                else
+                {
+                    Vector2 slide=Constrain(point+new Vector2(step.x,0));
+                    if(CanStep(point,slide))point=slide;
+                    slide=Constrain(point+new Vector2(0,step.y));
+                    if(CanStep(point,slide))point=slide;
+                }
+                if(TryCollect(point) && game.Modal)return;
             }
             StorePosition(point);
         }
@@ -126,6 +120,7 @@ namespace AntingAnting
         public void FrameView(float dt)
         {
             FrameCamera(dt);
+            if (!game.Modal) game.UI.KeepPlayerVisible(cam.WorldToScreenPoint(juan.position+Vector3.up*.2f));
             PlaceMarkers();
         }
 
@@ -149,48 +144,25 @@ namespace AntingAnting
         }
         Vector2 Constrain(Vector2 point) => IslandRoads.Constrain(point,openRegions,onVolcano,out _);
 
-        void UpdateKeys(float dt)
+        // Test actual foot positions, including intermediate steps on slow frames.
+        // Nothing is rendered or announced before the pickup is committed.
+        bool TryCollect(Vector2 foot)
         {
-            keyTime+=dt;nearbyKey=-1;
-            for(int i=0;i<keys.Length;i++)
+            const float reach = .15f;
+            for(int i=0;i<keyFeet.Length;i++)
             {
-                var art=keys[i];
-                if(!art)continue;
-                float lift=game.Prefs.reducedMotion?0:.04f*Mathf.Sin(keyTime*3+i);
-                art.transform.position=keyFeet[i]+Vector2.up*(.2f+lift);
-                var offset=keyFeet[i]-(Vector2)juan.position;
-                float distance=offset.sqrMagnitude;
-                bool close=(i==3)==onVolcano && distance<.82f*.82f && RevealsKey(keyFeet[i],offset);
-                if(close && !discovered[i])
-                {
-                    nearbyKey=i;
-                    if(game.Input.Move.sqrMagnitude<=.025f && !interacting)searchTime[i]+=dt;
-                    else searchTime[i]=0;
-                    if(searchTime[i]>=.6f)discovered[i]=true;
-                }
-                else searchTime[i]=0;
-                art.enabled=close && discovered[i];
-                if(!art.enabled || distance>.24f*.24f)continue;
+                if(!keyFeet[i].HasValue || (i==3)!=onVolcano ||
+                   (keyFeet[i].Value-foot).sqrMagnitude > reach*reach)continue;
                 if(!game.Save.Collect(Campaign.Stages[i]))continue;
-                art.gameObject.SetActive(false);
-                UnityEngine.Object.Destroy(art.gameObject);
-                keys[i]=null;
+                keyFeet[i]=null;
+                StorePosition(foot);
                 UpdateUI();
                 game.Audio.Play("key");
-                game.UI.Tell("Key found",keyFound:true);
+                game.UI.Tell("Key Obtained!",keyFound:true);
                 game.Persist();
-                return;
+                return true;
             }
-        }
-
-        bool RevealsKey(Vector2 site,Vector2 offset)
-        {
-            for(int i=1;i<4;i++)
-            {
-                Vector2 sample=site-offset*(i*.25f);
-                if((Constrain(sample)-sample).sqrMagnitude>.000001f || depth.BlocksFeet(sample))return false;
-            }
-            return true;
+            return false;
         }
 
         float walkPhase;
@@ -317,7 +289,7 @@ namespace AntingAnting
                 DrawTravel((Vector2)juan.position-travelStart,dt);
             }
             depth.Sort(juan.position.y);
-            UpdateKeys(dt);
+            if(!game.Modal && v.sqrMagnitude<=.025f)TryCollect(juan.position);
             if(game.Modal)return;
             if((uiClock-=dt)<=0){uiClock=.10f;UpdateUI();}
             if(interacting || !game.Input.Take("Interact"))return;
@@ -359,7 +331,6 @@ namespace AntingAnting
             if(selectedNode)selectedNode.gameObject.SetActive(unlocked && !ferry);
             string goal=!game.Save.medallion?"Gather food and firewood at the western fruit tree.":ferry?"Cross the water by banca":near>=0?Campaign.Names[near]+(unlocked?"":"  ·  Locked"):"";
             if(game.Save.clears.Contains("river") && atRiver && !ferry)goal="Long River  ·  Walk just above the dock marker to cross.";
-            if(nearbyKey>=0 && !discovered[nearbyKey])goal="A glint nearby! Stand still to uncover the key.";
             string prompt = interacting ? "" : !game.Save.medallion
                 ? (Vector2.Distance(juan.position, Point(tree)) < .54f ? "Inspect" : "")
                 : ferry ? "Board" : unlocked ? "Enter" : "";

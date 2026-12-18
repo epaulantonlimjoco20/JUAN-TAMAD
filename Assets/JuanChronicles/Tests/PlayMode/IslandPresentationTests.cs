@@ -345,7 +345,7 @@ public partial class CampaignPlayTests
         Assert.That(Game.Save.keys,Is.EquivalentTo(new[]{"forest"}));
         var art=Object.FindObjectsByType<SpriteRenderer>();
         Assert.That(art.Any(r=>r.name=="Keys/forest"),Is.False);
-        Assert.That(art.Any(r=>r.name=="Keys/river"),Is.True);
+        Assert.That(art.Any(r=>r.name=="Keys/river"),Is.False);
         Assert.That(Game.UI.Body.Find("Collection counter/Count").GetComponent<Text>().text,Is.EqualTo("1/4"));
         Interact();yield return Until(()=>Game.Modal && Game.Input.Context==Context.Menu,"River loadout");
         Button("Big Blast").onClick.Invoke();Button("Enter stage").onClick.Invoke();

@@ -22,6 +22,7 @@ namespace AntingAnting
         public bool Modal { get; private set; }
         public bool Busy => loading;
         internal bool CanReadComic => !loading && !Modal && !suspended && Input.Ready;
+        MobileDisplay display;
         CampaignStore store;
         ChronicleScene scene;
         IslandMap map;
@@ -83,7 +84,8 @@ namespace AntingAnting
             Illustrations.Open();
             Input = new ChronicleInput(entry.controls,Balance.aimHoldSeconds,Balance.aimDeadZone);
             Audio = new ChronicleAudio(gameObject, Prefs);
-            UI = new ChronicleUI(transform, Input, Prefs);
+            display = new MobileDisplay();
+            UI = new ChronicleUI(transform, Input, Prefs, display);
             UI.OnTap=Audio.Tap;
             Time.fixedDeltaTime = 1f / 60;
             if(Application.platform==RuntimePlatform.Android)
@@ -181,8 +183,9 @@ namespace AntingAnting
         {
             if (Input == null) return;
             Audio.Tick();
+            display.Tick();
             UI.Tick(Time.unscaledDeltaTime);
-            if (loading) return;
+            if (loading || suspended) return;
             Input.Sample();
             if(waitingForSave)
             {
@@ -223,6 +226,7 @@ namespace AntingAnting
             if(loading)return;
             map?.FrameView(Modal?0:Time.deltaTime);
             if(!Modal)stage?.FrameCamera(Time.deltaTime);
+            else stage?.RefreshBackdrop();
         }
 
         public bool Persist(Action onSaved=null)
@@ -308,7 +312,7 @@ namespace AntingAnting
             var atlas=Resources.Load<Texture2D>("Chronicles/DialogueCast");
             if(!atlas)return;
             // Put the waist behind the panel. Mirror right-facing artwork towards the text.
-            var bust=ChronicleUI.At(page,"Speaking character",new Vector2(.5f,0),214,415,520,520);
+            var bust=ChronicleUI.At(page,"Speaking character",new Vector2(.5f,0),214,415,520f*atlas.width*2/(atlas.height*3),520);
             var image=bust.gameObject.AddComponent<UnityEngine.UI.RawImage>();
             image.raycastTarget=false;
             image.texture=atlas;
@@ -326,20 +330,20 @@ namespace AntingAnting
             Portrait(page,line.speaker,line.text);
             var center=Vector2.one*.5f;
             var ink=new Color32(68,39,41,255);
-            var box=ChronicleUI.At(page,"Encounter dialogue",new Vector2(.5f,0),0,121,948,204);
+            var box=ChronicleUI.At(page,"Encounter dialogue",new Vector2(.5f,0),0,136,948,234);
             ChronicleUI.Background(box,ink,true);
-            ChronicleUI.Background(ChronicleUI.At(box,"Gold trim",center,0,0,940,196),new Color32(210,144,64,255));
-            ChronicleUI.Background(ChronicleUI.At(box,"Parchment",center,0,0,932,188),new Color32(255,239,192,255));
+            ChronicleUI.Background(ChronicleUI.At(box,"Gold trim",center,0,0,940,226),new Color32(210,144,64,255));
+            ChronicleUI.Background(ChronicleUI.At(box,"Parchment",center,0,0,932,218),new Color32(255,239,192,255));
             var tab=ChronicleUI.At(box,"Speaker backing",Vector2.up,124,9,324,68);
             ChronicleUI.Skin(tab,"plum_nameplate_blank");
             UI.Label(ChronicleUI.At(tab,"Speaker",center,0,0,272,48),line.speaker,28,ChronicleUI.Paper,display:true);
-            var speech=UI.Label(ChronicleUI.At(box,"Speech",center,0,20,842,90),
+            var speech=UI.Label(ChronicleUI.At(box,"Speech",center,0,31,842,96),
                 line.text,32,ink,TextAnchor.MiddleLeft);
             speech.resizeTextMinSize=23;speech.resizeTextMaxSize=32;speech.resizeTextForBestFit=true;
-            UI.Button(box,"Next",344,-60,168,48,()=>AdvanceDialogue(false),true).Select();
-            UI.Button(box,"Skip",174,-60,132,48,()=>Confirm("Skip story?", "Continue past this conversation?",
+            UI.Button(box,"Next",339,-63,194,74,()=>AdvanceDialogue(false),true).Select();
+            UI.Button(box,"Skip",136,-63,169,74,()=>Confirm("Skip story?", "Continue past this conversation?",
                 "Skip story", DrawDialogue, () => { panel = "dialogue"; AdvanceDialogue(true); }));
-            UI.Button(box,"Pause",-351,-60,150,48,Pause);
+            UI.Button(box,"Pause",-339,-63,194,74,Pause);
         }
         void AdvanceDialogue(bool skip)
         {
@@ -416,6 +420,7 @@ namespace AntingAnting
         {
             if(suspended==value)return;
             suspended=value;
+            display?.SetActive(!value);
             if (Input == null) return;
             Input.Clear();
             comic?.CancelGesture();
@@ -427,6 +432,7 @@ namespace AntingAnting
         void OnDestroy()
         {
             if(current!=this)return;
+            display?.Dispose();
             comic?.Dispose(); Input?.Dispose(); Illustrations.Close(); ChronicleUI.ReleaseArtwork();
             AudioListener.pause=false; Time.timeScale=1; current=null;
         }

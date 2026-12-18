@@ -30,12 +30,20 @@ public partial class CampaignPlayTests
             Assert.That(art.plate.sprite.rect.width,Is.EqualTo(2048),"Use only the unmirrored painting");
             Assert.That(art.plate.sharedMaterial.shader.name,Is.EqualTo("Anting Anting/Scenery"));
             Assert.That(art.plate.GetComponentsInChildren<SpriteRenderer>().Length,Is.EqualTo(2));
-            foreach(float aspect in new[]{16f/9,18f/9,19.5f/9,20f/9})
+            // Idle cels have different trimmed bounds. Compare the same drawing at each
+            // aspect to its authored size in the reference camera, without advancing time.
+            var hero=run.Juan.Art;
+            Assert.That(hero.Size,Is.EqualTo(1.055f).Within(.001f));
+            Vector2 reference=(Vector2)hero.renderer.bounds.size/CameraFraming.ReferenceStageHeight;
+            Assert.That(reference.y,Is.GreaterThan(0));
+            foreach(float aspect in new[]{16f/9,18f/9,19.5f/9,20f/9,21f/9,16f/10})
             {
                 cam.aspect=aspect;
                 run.FrameCamera(0,true);
-                float heroHeight=run.Juan.Art.renderer.bounds.size.y/(cam.orthographicSize*2);
-                Assert.That(heroHeight,Is.InRange(.179f,.205f),id+" Juan height");
+                var bounds=hero.renderer.bounds;
+                var span=cam.WorldToViewportPoint(bounds.max)-cam.WorldToViewportPoint(bounds.min);
+                Assert.That(span.y,Is.EqualTo(reference.y).Within(.001f),id+" Juan height");
+                Assert.That(span.x*aspect,Is.EqualTo(reference.x).Within(.001f),id+" Juan width");
                 foreach(float travel in new[]{0f,.5f,1f})
                 {
                     art.Frame(cam,travel);
@@ -233,17 +241,25 @@ public partial class CampaignPlayTests
             Assert.That(shoot.localScale.x/move.localScale.x,Is.EqualTo(preset=="Right-handed"?1.15f:1).Within(.001f));
             Assert.That(move.GetComponent<CanvasGroup>().alpha,Is.EqualTo(.8f));
         }
+        Button("Map controls").onClick.Invoke();
+        var mapEditor=PadEditor("Interact");
+        mapEditor.OnPointerDown(new PointerEventData(EventSystem.current));
+        mapEditor.Move("Interact",new Vector2(.81f,.27f));
+        Game.UI.Body.GetComponentsInChildren<Slider>().Single(t=>t.name=="Button size").value=1.22f;
+        Button("Stage controls").onClick.Invoke();
         var editor=PadEditor("Attack");
         editor.OnPointerDown(new PointerEventData(EventSystem.current));
         editor.Move("Attack",((RectTransform)PadEditor("Jump").transform).anchorMin);
         Assert.That(Game.UI.Body.GetComponentsInChildren<Text>().Any(t=>t.text.Contains("Controls overlap")),Is.True);
         Assert.That(Button("Apply").interactable,Is.False);
-        editor.Move("Attack",new Vector2(.76f,.52f));
+        editor.Move("Attack",new Vector2(.60f,.59f));
         Assert.That(Button("Apply").interactable,Is.True);
         var slider=Game.UI.Body.GetComponentsInChildren<Slider>().Single(t=>t.name=="Button opacity");
         slider.value=.62f;
         Button("Apply").onClick.Invoke();
         var saved=new CampaignStore(directory).Load().settings;
+        Assert.That(saved.placement.Position("Interact"),Is.EqualTo(new Vector2(.81f,.27f)));
+        Assert.That(saved.placement.Read("Interact").Scale,Is.EqualTo(1.22f).Within(.001f));
         var snapshot=JsonUtility.ToJson(saved.placement);
         foreach(var id in Campaign.Stages)
         {
@@ -253,7 +269,7 @@ public partial class CampaignPlayTests
             yield return SceneManager.LoadSceneAsync(SceneNames[Campaign.Index(id)]);
             yield return StageReady(id);
             var shoot=(RectTransform)Game.UI.Body.Find("Actions/Attack");
-            Assert.That(shoot.anchorMin,Is.EqualTo(new Vector2(.76f,.52f)));
+            Assert.That(shoot.anchorMin,Is.EqualTo(new Vector2(.60f,.59f)));
             Assert.That(shoot.GetComponent<CanvasGroup>().alpha,Is.EqualTo(.62f));
             Assert.That(Game.UI.Body.Find("Actions/Interact"),Is.Null);
             var module=shoot.GetComponent<FingerControl>();
