@@ -87,6 +87,57 @@ public partial class CampaignPlayTests
     }
 
     [UnityTest]
+    public IEnumerator ForestClearingOpensThePaintedRoadToLongRiver()
+    {
+        var save=Stage("forest",false);
+        save.attempt="";
+        save.hasMapPosition=true;
+        save.mapX=(445-600)*.02f;
+        save.mapY=(300-408)*.02f;
+        Assert.That(new CampaignStore(directory).Save(save),Is.True);
+        yield return SceneManager.LoadSceneAsync("Overworld");
+        yield return MapWalk();
+        var hero=GameObject.Find("Juan on the island").transform;
+        var scene=Object.FindAnyObjectByType<ChronicleScene>();
+        Assert.That(scene.mapPlate.sharedMaterial.IsKeywordEnabled("FOREST_TRAIL"),Is.False);
+        Game.Input.Down("Move",MoveFinger);
+        Game.Input.Drag("Move",MoveFinger,Vector2.right);
+        yield return new WaitForSecondsRealtime(.3f);
+        Game.Input.Up("Move",MoveFinger);
+        Assert.That(Game.Input.Context,Is.EqualTo(Context.Map));
+        Assert.That(hero.position.x,Is.GreaterThan(save.mapX+.01f),"Juan must actually reach the locked end of the road");
+        Assert.That(hero.position.x,Is.LessThanOrEqualTo((449-600)*.02f));
+        CaptureStage("Forest entrance locked");
+        yield return null;
+        save=Game.Save;
+        save.Begin("forest","shield");
+        save.Win("forest");
+        save.FinishStory("captives");
+        Assert.That(new CampaignStore(directory).Save(save),Is.True);
+        Object.Destroy(Game.gameObject);
+        yield return null;
+        yield return SceneManager.LoadSceneAsync("Overworld");
+        yield return MapWalk();
+        hero=GameObject.Find("Juan on the island").transform;
+        scene=Object.FindAnyObjectByType<ChronicleScene>();
+        var material=scene.mapPlate.sharedMaterial;
+        Assert.That(material.IsKeywordEnabled("FOREST_TRAIL"),Is.True);
+        Assert.That(material.GetTexture("_ForestTrail"),Is.SameAs(Illustrations.Texture("Maps/cleared_trail_3")));
+        Assert.That(Illustrations.Scenery.IsKeywordEnabled("FOREST_TRAIL"),Is.False);
+        foreach(var point in RiverPath.Take(11))yield return WalkIsland(hero,point);
+        yield return WalkIsland(hero,MapPoints(600,253)[0]);
+        yield return new WaitForSecondsRealtime(.35f);
+        CaptureStage("Forest trail bend");
+        yield return null;
+        foreach(var point in RiverPath.Skip(11))yield return WalkIsland(hero,point);
+        yield return new WaitForSecondsRealtime(.35f);
+        CaptureStage("Forest trail to river");
+        yield return null;
+        Assert.That(Game.Save.unlockedStages,Does.Contain("river"));
+        foreach(var point in RiverPath.Reverse())yield return WalkIsland(hero,point);
+    }
+
+    [UnityTest]
     public IEnumerator PhysicalKeyCanBeReachedWithBaselineMovement([ValueSource(nameof(KeySites))] string site)
     {
         var stage = site.Split('-')[0];

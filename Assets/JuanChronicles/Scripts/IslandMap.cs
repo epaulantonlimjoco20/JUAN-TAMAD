@@ -36,12 +36,12 @@ namespace AntingAnting
             scene.mapPlate.sprite=Illustrations.Flat("Maps/"+g.Save.mapState);
             scene.mapPlate.sharedMaterial=Illustrations.Scenery;
             mapBounds=scene.mapPlate.bounds;
-            openRegions=Mathf.Max(1,g.Save.unlockedStages.Count);
-            if(g.Save.clears.Contains("forest"))
-                Illustrations.Place(scene.transform,"Maps/cleared_trail_"+g.Save.mapState,Vector2.zero,
-                    new Vector2(24,12),scene.mapPlate.sortingOrder+1).sharedMaterial=Illustrations.Scenery;
+            // The road and its painting must open together, including on a resumed save.
+            bool forestCleared=g.Save.clears.Contains("forest");
+            openRegions=Mathf.Clamp(g.Save.unlockedStages.Count,1,forestCleared ? 4 : 2);
             depth=scene.gameObject.AddComponent<IslandDepth>();
             depth.Build(scene.mapPlate);
+            if(forestCleared)depth.OpenForestTrail(g.Save.mapState);
             for(int i=0;i<Campaign.Stages.Length;i++)
             {
                 string region=Campaign.Stages[i];

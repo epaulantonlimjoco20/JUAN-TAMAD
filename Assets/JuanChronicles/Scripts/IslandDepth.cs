@@ -11,6 +11,7 @@ namespace AntingAnting
         readonly List<Sprite> crops=new List<Sprite>();
         readonly List<float> bases=new List<float>();
         SpriteRenderer painting;
+        Material forestPainting;
         readonly List<PolygonCollider2D> solids=new List<PolygonCollider2D>();
 
         public void Build(SpriteRenderer source)
@@ -48,6 +49,16 @@ namespace AntingAnting
                 370,506,370,530,359,535,355,540,350,540,350,534,326,534,318,543,310,543,315,532,304,531,305,510);
         }
 
+        public void OpenForestTrail(int mapState)
+        {
+            // The transparent road and the map share normalized coordinates but have
+            // different source resolutions. Draw them in one pass on the island itself.
+            forestPainting=new Material(painting.sharedMaterial);
+            forestPainting.SetTexture("_ForestTrail",Illustrations.Texture("Maps/cleared_trail_"+mapState));
+            forestPainting.EnableKeyword("FOREST_TRAIL");
+            painting.sharedMaterial=forestPainting;
+        }
+
         public Transform CreateBanca(Vector2 dockedPosition,int mapState)
         {
             // The repaired berth is registered to the original painting in source pixels.
@@ -60,7 +71,7 @@ namespace AntingAnting
                 bounds.max.y-(529+pixels.y*.5f)*pixelSize.y);
             var water=Illustrations.Place(transform,berth,Vector2.zero,Vector2.Scale(pixels,pixelSize),1);
             water.gameObject.name="Volcano berth water";
-            water.sharedMaterial=painting.sharedMaterial;
+            water.sharedMaterial=Illustrations.Scenery;
             water.transform.position=center;
 
             var banca=Illustrations.Place(transform,"Boat/OverworldBanca",Vector2.zero,new Vector2(1.32f,.67f),5);
@@ -152,6 +163,7 @@ namespace AntingAnting
 
         void OnDestroy()
         {
+            if(forestPainting)Destroy(forestPainting);
             foreach(var crop in crops)if(crop)Destroy(crop);
         }
     }

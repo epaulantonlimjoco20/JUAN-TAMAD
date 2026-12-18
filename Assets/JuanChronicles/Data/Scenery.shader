@@ -3,6 +3,7 @@ Shader "Anting Anting/Scenery"
     Properties
     {
         [PerRendererData] _MainTex ("Painting", 2D) = "white" {}
+        [NoScaleOffset] _ForestTrail ("Cleared forest trail", 2D) = "black" {}
     }
     SubShader
     {
@@ -17,11 +18,16 @@ Shader "Anting Anting/Scenery"
             #pragma vertex SceneryVertex
             #pragma fragment SceneryFragment
             #pragma multi_compile_instancing
+            #pragma multi_compile_local_fragment _ FOREST_TRAIL
             #include "Packages/com.unity.render-pipelines.universal/Shaders/2D/Include/Core2D.hlsl"
             struct Attributes { COMMON_2D_INPUTS half4 color : COLOR; };
             struct Varyings { COMMON_2D_OUTPUTS half4 color : COLOR; };
             #include "Packages/com.unity.render-pipelines.universal/Shaders/2D/Include/2DCommon.hlsl"
             float4 _MainTex_TexelSize;
+            #if defined(FOREST_TRAIL)
+                TEXTURE2D(_ForestTrail);
+                SAMPLER(sampler_ForestTrail);
+            #endif
 
             Varyings SceneryVertex(Attributes input)
             {
@@ -92,6 +98,10 @@ Shader "Anting Anting/Scenery"
                 color = lerp(color,half3(.105,.064,.136),.35*ink);
                 color += half3(.032,.013,-.006)*smoothstep(.025,.12,fine+.28*broad)*strength;
                 color += (base-light)*.055 + half3(.020,.012,.014)*smoothstep(.04,.44,light);
+                #if defined(FOREST_TRAIL)
+                    half4 trail = SAMPLE_TEXTURE2D(_ForestTrail, sampler_ForestTrail, uv);
+                    color = lerp(color, ToPaint(trail.rgb), trail.a);
+                #endif
                 c.rgb = FromPaint(saturate(color));
                 return c * input.color;
             }

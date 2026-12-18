@@ -206,13 +206,10 @@ public partial class CampaignPlayTests
         Assert.That(new CampaignStore(directory).Save(saved), Is.True);
         yield return SceneManager.LoadSceneAsync("Overworld");
         yield return Until(() => Game && Game.Input.Context == Context.Map && Game.Input.Ready, "Riverbank ready");
-        var trail = GameObject.Find("Maps/cleared_trail_" + Game.Save.mapState);
-        Assert.That(trail, Is.Not.Null);
-        trail.SetActive(false);
-        yield return new WaitForSecondsRealtime(.32f);
-        CaptureStage("Forest trail before");
-        yield return null;
-        trail.SetActive(true);
+        var plate = Object.FindAnyObjectByType<ChronicleScene>().mapPlate;
+        Assert.That(plate.sharedMaterial.IsKeywordEnabled("FOREST_TRAIL"),Is.True);
+        Assert.That(plate.sharedMaterial.GetTexture("_ForestTrail"),
+            Is.SameAs(Illustrations.Texture("Maps/cleared_trail_"+Game.Save.mapState)));
         CaptureStage("Cleared forest path");
         yield return null;
         var hero = GameObject.Find("Juan on the island").transform;
